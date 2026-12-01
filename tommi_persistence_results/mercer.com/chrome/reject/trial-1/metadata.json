@@ -1,0 +1,55 @@
+{
+  "website": "http://www.mercer.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-01T02:10:58.185Z",
+  "endTime": "2026-12-01T02:12:18.997Z",
+  "requestCount": 412,
+  "cookieCount": 45,
+  "beforeConsent": 45,
+  "afterConsent": 51,
+  "returningVisit": 45,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 6,
+    "retained": 45,
+    "addedCookies": [],
+    "removedCookies": [
+      "s_cc",
+      "AMCVS_7205F0F5559E57A87F000101%40AdobeOrg",
+      "s_sq",
+      "PLAY_SESSION",
+      "PHPPPE_ACT",
+      "ext_trk"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:11:09.928Z",
+      "cookieCount": 45,
+      "requestCountSoFar": 163
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:12:00.067Z",
+      "cookieCount": 51,
+      "requestCountSoFar": 359
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:12:11.932Z",
+      "cookieCount": 45,
+      "requestCountSoFar": 412
+    }
+  ],
+  "errors": []
+}

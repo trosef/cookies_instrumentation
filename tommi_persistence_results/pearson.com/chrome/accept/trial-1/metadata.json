@@ -1,0 +1,50 @@
+{
+  "website": "http://www.pearson.com",
+  "browser": "Chrome",
+  "condition": "accept",
+  "trial": "1",
+  "startTime": "2026-12-01T02:12:38.937Z",
+  "endTime": "2026-12-01T02:13:50.167Z",
+  "requestCount": 836,
+  "cookieCount": 84,
+  "beforeConsent": 80,
+  "afterConsent": 85,
+  "returningVisit": 84,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 1,
+    "retained": 84,
+    "addedCookies": [],
+    "removedCookies": [
+      "SM"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:12:52.151Z",
+      "cookieCount": 80,
+      "requestCountSoFar": 330
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:13:34.034Z",
+      "cookieCount": 85,
+      "requestCountSoFar": 587
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:13:46.193Z",
+      "cookieCount": 84,
+      "requestCountSoFar": 835
+    }
+  ],
+  "errors": []
+}

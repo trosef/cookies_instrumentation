@@ -1,0 +1,460 @@
+[
+  {
+    "name": "osano_consentmanager_uuid",
+    "value": "e5bd8436-625c-4ae9-a484-a7b3243c1909",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1827627121.790437,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_fid",
+    "value": "055F0BAB0320EDA5-061772898FF62CC5",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1830651060.239777,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_vi_yywxxyqfwqfwx7Byzqcdfx7Bp",
+    "value": "[CS]v4|3587165A1D77ED0E-60001CEF65BB8097|6B0E2CB4[CE]",
+    "domain": ".omtrdc.net",
+    "path": "/",
+    "expires": 1830651098.918051,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dmdbase_cdc",
+    "value": "DBSET",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1796092860,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "nmstat",
+    "value": "bd8069df-8b56-9bb8-349d-8df3c0338e96",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1830651060.759179,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "demdex",
+    "value": "03239146334214642834179389366080464812",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811643061.193315,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "480f5020-0e14-441b-b56b-33efdc71a9f7",
+    "domain": ".company-target.com",
+    "path": "/",
+    "expires": 1830305460.883432,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1796091060|ix:0|mctv:0|pm:0|rp:0",
+    "domain": ".company-target.com",
+    "path": "/",
+    "expires": 1830305460.883465,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rlas3",
+    "value": "8P422IgCAaWuo1ePoPSdLFV8YbL1p+oga+wbP45Lm1Y=",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1827627061.156894,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tvid",
+    "value": "7f3b6224ad0047eca0f72390048f7fee",
+    "domain": ".tremorhub.com",
+    "path": "/",
+    "expires": 1827647961.114927,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tv_UIDM",
+    "value": "480f5020-0e14-441b-b56b-33efdc71a9f7",
+    "domain": ".tremorhub.com",
+    "path": "/",
+    "expires": 1830651061.115084,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMID",
+    "value": "aw4stcAoJIsANc8uAVAQhgAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827627061.187899,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "1615",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803867061.116808,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "1615",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803867061.187933,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "KRTBCOOKIE_1571",
+    "value": "24048-480f5020-0e14-441b-b56b-33efdc71a9f7&KRTB&24062-480f5020-0e14-441b-b56b-33efdc71a9f7&KRTB&24063-480f5020-0e14-441b-b56b-33efdc71a9f7&KRTB&24070-480f5020-0e14-441b-b56b-33efdc71a9f7",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798683061.117176,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796091061",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798683061.11721,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.591665378.1796091061",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1803867061,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "everest_g_v2",
+    "value": "g_surferid~aw4stQAAAC-Hmwmh",
+    "domain": ".everesttech.net",
+    "path": "/",
+    "expires": 1827627061.143568,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|HW2w5D3XGMSWrC1LB5KrsBLs4YTpzuPCzmwNWXMvEF0h0O4EZoEH2npryrWaEQJa1uxJGBpFKsqM1KxoLazItzi71d9IH1OcZs3yLSpkSGJNziPZZVaI7ZAXYPUoZJaHBfjcdlv11QuNJkEBAbpywhZx4g23VYMPPCW6n/6wpG/TmoFL5pKQsaZr5ZVxLWDe",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827627061.153225,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://mercer.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX428SF1-L-J8N4",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827627061.153508,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX428SF1-L-J8N4",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827627061.153525,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://mercer.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|HW2w5D3XGMSWrC1LB5KrsBLs4YTpzuPCzmwNWXMvEF0h0O4EZoEH2npryrWaEQJa1uxJGBpFKsqM1KxoLazItzi71d9IH1OcZs3yLSpkSGJNziPZZVaI7ZAXYPUoZJaHBfjcdlv11QuNJkEBAbpywhZx4g23VYMPPCW6n/6wpG/TmoFL5pKQsaZr5ZVxLWDe",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827627061.153539,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1803867061.153552,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://mercer.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "pxrc",
+    "value": "CLXZuNgGEgUI6AcQABIGCMrdKhAA",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1801275061.156928,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796695862.202427,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dpm",
+    "value": "03239146334214642834179389366080464812",
+    "domain": ".dpm.demdex.net",
+    "path": "/",
+    "expires": 1811643061.193338,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "057278857BB5672E069460A77A686615",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829787062.202388,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "li_sugr",
+    "value": "54195c60-f7dc-468e-8fcb-a3eea6950223",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1803867061.641415,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&b35576b0-a030-4f07-8245-30103d169dd5\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1827627061.641464,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=OGST03:s=O:r=O:a=O:p=O:g=3867:u=1:x=1:i=1796091061:t=1796177461:v=2:sig=AQH2iwGKo7eKkYfWZ6GkkH98QL1WdxY_\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796177461.220007,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "FWoXHKJdVZC1y4YggHxhwUUMOZeK3IK1MiRl1DfYkOY-1796091061.204105-1.0.1.1-emGLB8KAC8mq6_M3x39ODqUh.7AgNCAlxqVReKApMVBtcazgmPjaNZQqzaUsLOsBDc0eAFTeLAZf3tCuHOKXODbM5KNlNCK_b9EXQRZWGy0GgofrjJ7dMBQ9iTKpjTY_",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796092861.220027,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://mercer.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "AMCV_7205F0F5559E57A87F000101%40AdobeOrg",
+    "value": "1585540135%7CMCIDTS%7C20789%7CMCMID%7C03197922167464179404183504902019652195%7CMCAAMLH-1796695860%7C7%7CMCAAMB-1796695860%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1796098261s%7CNONE%7CMCSYNCSOP%7C411-20796%7CMCAID%7CNONE%7CvVersion%7C4.4.0",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1830651061.290265,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQJm_JTiT8FRiQAAAaIvXqR5Zp9UhmHA6FpXocvAtBwKojeyVIid4k45BSSA0BbDl9e5MwUxc4UOeg",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798683061.328696,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQKcA3MKsRMVkgAAAaIvXqR6wc4AKmnrL8YwF2dxqWGfe70ZE6u3ekVQMIO83cU3X56838oIr09Tv8_Mvzf9bQ",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798683061.328706,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUkgI_ZsOeSjJmCek7F2vejgo_S902chEmKONDsUm20bZp1dOJm6ZR5ll1YhBVI",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830651061.443501,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&20261201021101c31b23fe-431f-47bc-83e2-1197e1ebeb51AQHcTVulJOsr7ggo-qypTbD3_TjDHlNK\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1827627061.491911,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "utag_main",
+    "value": "v_id:01a22f5e9e7c0053e4c47c2af27005075001d06d007ee$_sn:1$_se:4$_ss:0$_st:1796092874620$ses_id:1796091059839%3Bexp-session$_pn:1%3Bexp-session$vapi_domain:mercer.com",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1827627074,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_nr",
+    "value": "1796091077798-New",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1827627077,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "osano_consentmanager",
+    "value": "hnwySPQ_9C36PHaO9Xw1VdmCuY-cR3Yg47ux2YekqLjRDtR-5WdtAE9t87s4IKVParaHjDCpztGIXq96EGWtgNO-syFBplqvZLa7slWFUtGmEVkayEzH11UveE1rROJwfdHwmUTDThrLjS1jA37iOYTSDcc23Si-ZMdLzeGTtxUg6KBZASoMi0e28pPZgByaKLBWhFJ530zNDx9HE1ghmI-0oXgJiy6Uo7f-TDmdYRiwFObGLzb80WtJDQBMsybrtWg4Ot7KeepbAiD4mHlXFwCHSnmwxo613rtMbnYYrKr-GUirkdtGe9KPFj7TaxSD",
+    "domain": ".mercer.com",
+    "path": "/",
+    "expires": 1827627121.790526,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "VISITED_LANG",
+    "value": "en",
+    "domain": "careers.marsh.com",
+    "path": "/",
+    "expires": 1803867111,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "VISITED_COUNTRY",
+    "value": "global",
+    "domain": "careers.marsh.com",
+    "path": "/",
+    "expires": 1803867111,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "PHPPPE_GCC",
+    "value": "a",
+    "domain": "careers.marsh.com",
+    "path": "/",
+    "expires": 1803867111,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "Per_UniqueID",
+    "value": "1a22f5f66ae14a2-e1000-85d1-1a22f5f66af2540",
+    "domain": "careers.marsh.com",
+    "path": "/",
+    "expires": 1827627111,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AWSALB",
+    "value": "+v7bzcLb8dXV6BFOIfJozK90zwhlO6oQ0paEN+2o5i9WzV1Ube1IbtfmVkLlb1QPqAtstgWqaruv3nryAaM5u1hsxUAQe4+8m8OoS4MNEAnd89MdaI6JKt6yNEKx",
+    "domain": "www.mercer.com",
+    "path": "/",
+    "expires": 1796695921.732115,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBCORS",
+    "value": "+v7bzcLb8dXV6BFOIfJozK90zwhlO6oQ0paEN+2o5i9WzV1Ube1IbtfmVkLlb1QPqAtstgWqaruv3nryAaM5u1hsxUAQe4+8m8OoS4MNEAnd89MdaI6JKt6yNEKx",
+    "domain": "www.mercer.com",
+    "path": "/",
+    "expires": 1796695921.732383,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

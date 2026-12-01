@@ -1,0 +1,53 @@
+{
+  "website": "http://www.kia.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-01T01:53:46.759Z",
+  "endTime": "2026-12-01T01:54:58.522Z",
+  "requestCount": 706,
+  "cookieCount": 86,
+  "beforeConsent": 89,
+  "afterConsent": 90,
+  "returningVisit": 86,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 4,
+    "retained": 86,
+    "addedCookies": [],
+    "removedCookies": [
+      "_cl",
+      "DotomiSession_83396",
+      "s_sess",
+      "_sda:kia:T1:session"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T01:53:58.751Z",
+      "cookieCount": 89,
+      "requestCountSoFar": 318
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T01:54:42.645Z",
+      "cookieCount": 90,
+      "requestCountSoFar": 576
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T01:54:54.780Z",
+      "cookieCount": 86,
+      "requestCountSoFar": 706
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "name": "__cf_bm",
+    "value": "YLUzgqybTeoZBQouNiyKbbZR2euG42gvh0zMhrO_gBk-1796090744.6018927-1.0.1.1-Rt4V3CntzS83Prr.d0TZAAXJ0sGeS.tQNoGz77gy3YnXKPZoZwSxkB2FFeyImLN59.1euPslB0IAY6WMevYPOc8QD_iLkLQ0Zj1Rfy4K0FbPZfaTBsd2Xu.Xtv9IAfRh",
+    "domain": ".cbre.com",
+    "path": "/",
+    "expires": 1796092544.570011,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cbre.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "TiPMix",
+    "value": "25.685764995026062",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": 1796094345.326933,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "x-ms-routing-name",
+    "value": "self",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": 1796094345.326964,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "globalliveweb#lang",
+    "value": "en",
+    "domain": "www.cbre.com",
+    "path": "/",
+    "expires": 1830650797.399212,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CLID",
+    "value": "cd1c5b96d5664a84b570d540cea76002.20261201.20271201",
+    "domain": "www.clarity.ms",
+    "path": "/",
+    "expires": 1827626745.660328,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_zitok",
+    "value": "68fb356d0eb58bbfafcf1796090745",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": 1827626745,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "MUID",
+    "value": "29588A3EDBE0616F1949921CDADC60E2",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829786747.108042,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1796695547.108118,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SRM_B",
+    "value": "29588A3EDBE0616F1949921CDADC60E2",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1829786747.108151,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "29588A3EDBE0616F1949921CDADC60E2",
+    "domain": ".clarity.ms",
+    "path": "/",
+    "expires": 1829786746.176158,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1796695546.176248,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ANONCHK",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1796091346.176312,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "5KAJ1VnF1dXXK012ifiKDus2cU2bKrOdB8A8cHNUzVo-1796090746.2452636-1.0.1.1-WjveV2Ry_tys2J23EmQtmwb5sCXAnYIFzZBATsnSE9avAMmcq04wSkq74NbThQjRGiYC8dZI8S6q67RR3nQ73X45hOv6ZtwWCwAnjQIBnC.FdDIvFx6I58WVrtd_qifK",
+    "domain": ".zoominfo.com",
+    "path": "/",
+    "expires": 1796092546.267922,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cbre.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-01T02:05:47.491Z",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": 1827626747,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ajs_anonymous_id",
+    "value": "332ac23a-2961-4174-acfe-203cbcd3fdfb",
+    "domain": ".cbre.com",
+    "path": "/",
+    "expires": 1827626801,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "coveo_visitorId",
+    "value": "08518e27-8260-4012-91d3-0e6f430946ab",
+    "domain": ".cbre.com",
+    "path": "/",
+    "expires": 1827647707,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Mon+Nov+30+2026+20%3A06%3A37+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A0%2CC0004%3A0%2CC0003%3A0&geolocation=US%3BAL&AwaitingReconsent=false",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": 1827626797,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ARRAffinity",
+    "value": "2b3b3009ca74641fc58536feefa27f238968565da3704e238e905a41f30977d6",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ARRAffinitySameSite",
+    "value": "2b3b3009ca74641fc58536feefa27f238968565da3704e238e905a41f30977d6",
+    "domain": ".www.cbre.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

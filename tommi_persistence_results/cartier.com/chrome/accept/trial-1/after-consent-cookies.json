@@ -1,0 +1,1110 @@
+[
+  {
+    "name": "X-AB",
+    "value": "69c2b286da6a4976878c344c983027e3",
+    "domain": "sc-static.net",
+    "path": "/scevent.min.js",
+    "expires": 1796176746.703987,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_GRECAPTCHA",
+    "value": "09AKhCRwjKIMUVVvVxg7-b1_9dP614vJyjYxHsZOwvYIxKiOJINNxWrsQ1ImDWSu3BWD1LJT418-Smjqkyn6Cv0so",
+    "domain": "www.google.com",
+    "path": "/recaptcha",
+    "expires": 1811642388.002635,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "geolocation-popin-displayed",
+    "value": "true",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cquid",
+    "value": "||",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cq_dnt",
+    "value": "0",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dw_dnt",
+    "value": "0",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__Secure-YNID",
+    "value": "Ct8BCAUSkQEBDB6PDEs9aBgNU84Xlw92EpnUq1VYjKOLERVeK9Q0JJzCiS53rD_8NF4Doo1Ti24iOH8DMaRx7g0PS8bxb52pYjTygEb3snk_uu238z4xqOdqFXR2hRTGAEncKNriw-myUutUuw_tEiHfEyJe94iAb0tWrmzE17eRMV9dSiQZH5sjXWcxonc-qhHtkXi__owdKAUyRQEcWPVq92H1WtOf7hYyaNHQ4rouY0ZtgSUpW2G4NRds2qd-c5co4Pf3y8dTNLjPjltJbEAeXqxeQNNm9-2gUMLnOWA8Ag",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811642342.71532,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "YSC",
+    "value": "qNnoOVTksVU",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VISITOR_INFO1_LIVE",
+    "value": "RoMLqAtjVxQ",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811642342.715563,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VISITOR_PRIVACY_METADATA",
+    "value": "CgJVUxIEGgAgTQ%3D%3D",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811642342.715615,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "__Secure-ROLLOUT_TOKEN",
+    "value": "CJOk3pnhm6nE9wEQhJL29o2xmAMYhJL29o2xmAM%3D",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811642342.715661,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "TCPID",
+    "value": "1261111959211063748267",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830045542,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dwac_7df8b4c397fc8337ee325e115c",
+    "value": "hBEVtT8kRHUoNCgoHFGBCWhFJNeyuGNT0-4%3D|dw-only|||USD|false|US%2FCentral|true",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sid",
+    "value": "hBEVtT8kRHUoNCgoHFGBCWhFJNeyuGNT0-4",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dwanonymous_a4934b446d68e1eafe38fa7e6283003c",
+    "value": "abQD62DHRYIKm176UJ9qnEVEwQ",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1811642343.199407,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dwsid",
+    "value": "llIJa3n7XiApwmT2b8N5tnoGOAn0Z3kG0hjNzxx4v_aJNKLmW3so4KyWi1cWm1DTOpLMzuXzvqzdHID_EQgR7w==",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ak_bmsc",
+    "value": "5F3CC77AD62FB1240C25B229850940E6~000000000000000000000000000000~YAAQ5lYOF7elMPGhAQAA265TLwLNfMFmM3EGiOSGGcypC0mZpWddLP8jVG4puBmplMdaWTxsaFu+gRZkq7agOu4ywef/RdIoZUiFaGkrC+FMdxF1ShShYN3qTWtwpSjf95//ueJf7ymlQSKd8c/HJUbcv+2oWicQCk0+LAsBGQrdVDPiuQnqYM3Ovmw38SA7JhYQTj76gA6+6PWZ0X4iIm3zRkfyGJaaQEbTR6zLToH5UzlW1tWuCUrE/9syEAauNXlOetP9vEh1QJkZ4o+4ed5QCeLbnWIoowKjdVdbKvUHHEpOP8ZqdOuBrCdAOtKKzLJMZQF5HrKMB85iwL6UlUOR1VSj9sowb3lJcIoyp47k9LCLU+O40qrfvGAsaO9TTRYJdpPLuqXJxO5CsP9D5bYPKIA0isBTpxmt0s8Vr+yhG8mPU/ZXOra/ic4Kj3bN6kePv9h9jLCySg/odbB4Pyk8QaUdeEgCZe0ixhmigtpJDCbmTYs/pvHtaup+yQIA+EVZEcMIS2HH7VbAyw==",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796097541.200081,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uuid",
+    "value": "abuVth7JMuJBJVQGUJKdDqGJd6",
+    "domain": ".cquotient.com",
+    "path": "/",
+    "expires": 1830218387.587463,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cq_uuid",
+    "value": "abuVth7JMuJBJVQGUJKdDqGJd6",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830218387.899846,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cq_seg",
+    "value": "0~0.00!1~0.00!2~0.00!3~0.00!4~0.00!5~0.00!6~0.00!7~0.00!8~0.00!9~0.00",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1798682387.899932,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cqcid",
+    "value": "abQD62DHRYIKm176UJ9qnEVEwQ",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TC_PRIVACY_CPRA",
+    "value": "0%40029%7C1%7C6977%401%2C2%2C3%2C5%404%401796090346167%2C1796090346167%2C1829786346167%40",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TC_PRIVACY_CPRA_CENTER",
+    "value": "1%2C2%2C3%2C5",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "raf_ns",
+    "value": "false",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1801571109.1796090346",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1803866346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1301012918.1796090346",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "aatSession",
+    "value": "amzn1.1.1796090346000.af1cec66-a018-4f9b-9036-2819432317c3",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1798682346,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__pdst",
+    "value": "d1a382b8429149afbcf3416022f84888",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "li_sugr",
+    "value": "5ff69a23-40dd-45dc-a6d2-303b07aabde2",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1803866388.07008,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=TGST03:s=T:r=T:a=T:p=T:g=3831:u=1:x=1:i=1796090346:t=1796176746:v=2:sig=AQEAQA4zx5sVXS-_xtvhPi2ATi28JPwk\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796176746.703698,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&3d235c71-5007-41d2-8684-2e0b10f85c7d\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1827626388.070116,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "VoVYP6kI5I5nRjHmS.AXI1.TYLv7tyE.ZEWuzbAyXFA-1796090346.6941295-1.0.1.1-GMrSallnYu.N76QG0fRTaz4RcCPl5sjwYf8jIsKrG1s33_q3oef.k_8CuGY0DdhcBUYDgXyPhIjTPe.nGWHFWHiWLjrvPUw450eYoUmTwQjuf0_t8ar6dcKdaRemHZRx",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796092146.703714,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "rlas3",
+    "value": "vm1ARFwsMIdRf8hJ5xqcOmTYxRRNjx6KFFl3WBjgMMQ=",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1827626346.705392,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ttp",
+    "value": "3MquJTFY0V2nvNXwOArhIUn9ptC.1796090346724",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1829786387.822242,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_scid",
+    "value": "t-rbHqV4F0x6c8iPGsjJUaT_l6jRCRaW",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830218346,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MUID",
+    "value": "0CF0751893906A8D3DBA6D3A92AC6B1B",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829786346.733582,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796695146.733608,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ad-id",
+    "value": "A2_MQA5mYESgiYiyqZr78t0",
+    "domain": ".amazon-adsystem.com",
+    "path": "/",
+    "expires": 1814407188.04403,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ad-privacy",
+    "value": "0",
+    "domain": ".amazon-adsystem.com",
+    "path": "/",
+    "expires": 1830650388.044129,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQK17yp_-1uUmQAAAaIvU71R-Cjk0_dex1m0_abKzQjoRygGLZozn4ohjewL2iNxJ_5N3dIpTFamtg",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798682346.784864,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQIJi_Fq8B_JgwAAAaIvU71RUmViblP0husxfmMu1QEY28yIqzPX-t3gOUfiVbsKm5uA_Au-pQoTgBEg1bTGWQ",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798682346.784906,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01M8QN7FBKNCEKQ6CJE6QB1HB5_.tt.1.1796090346867",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TDID",
+    "value": "a583396a-b6da-4ba2-b619-20161e42c9da",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626388.595018,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&20261201015906fbd84ea6-a58b-44f2-8f7b-cc3e3c0fe875AQGjRxVDi_Z-h2Iv-12s7rC7Y-N1-S8l\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1827626346.913219,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kampyle_userid",
+    "value": "185d-2e64-e8b4-a9c9-a0f7-0184-edd5-3789",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626346,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tfpsi",
+    "value": "ae9df63b-8ea2-4828-a182-1f07fa70ee98",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796092187.96872,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tfpvi",
+    "value": "10001cbb-3d70-46ae-af71-080546937843",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1803866387.830469,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUk4qibuKQOwAA25Ukhv0O8WDAiXGP8JGc6BXs-aVP-OF-ld4gpDYSqxwT0MLVo",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830650347.049584,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1796090347094.479380165407679435",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1803866388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "kampyleUserSession",
+    "value": "1796090347134",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626347,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kampyleUserSessionsCount",
+    "value": "1",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626347,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kampyleUserPercentile",
+    "value": "94.68620778204672",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626347,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "WID",
+    "value": "1b8901cf-fc73-4181-90e6-849301fa12f8",
+    "domain": ".commander1.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uid",
+    "value": "0e252203006b0a96966b4551",
+    "domain": ".adotmob.com",
+    "path": "/",
+    "expires": 1811642347.235549,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uuid",
+    "value": "0e252203006b0a96966b4551",
+    "domain": ".adotmob.com",
+    "path": "/",
+    "expires": 1811642347.235581,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "partners",
+    "value": "AYL%3A1796090347195%3BAPN%3A1796090347195%3BDMX%3A1796090347195%3BGOO%3A1796090347195%3BQUA%3A1796090347195%3BRUB%3A1796090347195%3BSCM%3A1796090347195%3BSMA%3A1796090347195%3BSTI%3A1796090347195%3BTEA%3A1796090347195",
+    "domain": ".adotmob.com",
+    "path": "/",
+    "expires": 1811642388.106972,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|EQD9Kmk3cAgNMv7V9lBZxHHikT4EP/biJYLnkhpDnesh0O4EZoEH2npryrWaEQJarc1knWdjZAmM1KxoLazIt9i2Wk5FrGos0XY24Ec+XLt+aGkC/AH+43NVfScj5L1xFiEkuHIF1moSEHvDKlb3aD30QHm7cT/HF64gtd3/XepbOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626347.308469,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX41THM2-Z-2GMQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626347.308543,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX41THM2-Z-2GMQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626347.308573,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|EQD9Kmk3cAgNMv7V9lBZxHHikT4EP/biJYLnkhpDnesh0O4EZoEH2npryrWaEQJarc1knWdjZAmM1KxoLazIt9i2Wk5FrGos0XY24Ec+XLt+aGkC/AH+43NVfScj5L1xFiEkuHIF1moSEHvDKlb3aD30QHm7cT/HF64gtd3/XepbOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626347.3086,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sc_at",
+    "value": "v2|H4sIAAAAAAAA/03GuRHAMAgEwIqY4aTTg7sBhKtQ8U690Tb4uzFDwoLCwyHeKiW8Bjx3newX1AfLppp2rvurfjxmjAFAAAAA",
+    "domain": ".snapchat.com",
+    "path": "/",
+    "expires": 1829786347.633982,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "L74vrF2NGKU57tQ_3kCpUV74P6pEAQROjLbCyQdbzH_5G5itTG8wENUWnh3ZfSyZ4vaQoY881_jwDBCy5dEy2FhlTuYiEPP5TqmfRNgF1II.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866388.609113,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://cartier.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "8309936195956787803",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866388.6092,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_TS",
+    "value": "1796090347509",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274347.557337,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_DID",
+    "value": "785a4b6d-ae0b-4427-b049-5cd4e44f58d5",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274347.557386,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_3WAY_SYNCS",
+    "value": "",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274347.557407,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_evga_5e0c",
+    "value": "{%22uuid%22:%22f95b63d9a51738d4%22}",
+    "domain": ".www.cartier.com",
+    "path": "/",
+    "expires": 1830650389.161953,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_sctr",
+    "value": "1%7C1796018400000",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830218347,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_sfid_dc61",
+    "value": "{%22anonymousId%22:%22f95b63d9a51738d4%22%2C%22consents%22:[]}",
+    "domain": ".www.cartier.com",
+    "path": "/",
+    "expires": 1830650388.844047,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "fr",
+    "value": "0Qh4r6Z0tJywCvhfo..BrDioD...1.0.BrDioD.AWc-NqwRzwss4ku3kuKK_75L5Uw",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1803866371.704722,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_pin_unauth",
+    "value": "dWlkPU1HRmtaVFEzTW1RdFpqTmtNQzAwTkRGa0xUazBPVE10T0Rkak1HUXhNRE5qTmprMQ",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1827626388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tuuid",
+    "value": "0044a80f-b7c0-43a8-b30e-2f00c49ab137",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827626378.886545,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "1796090378",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827626378.842351,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1796090378",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827626378.886592,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMID",
+    "value": "aw4qCsAoJaMAKyYJAV3u8wAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827626378.911885,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "2902",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803866378.855454,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "2902",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803866378.911917,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "KRTBCOOKIE_377",
+    "value": "6810-a583396a-b6da-4ba2-b619-20161e42c9da&KRTB&22918-a583396a-b6da-4ba2-b619-20161e42c9da&KRTB&22926-a583396a-b6da-4ba2-b619-20161e42c9da&KRTB&23031-a583396a-b6da-4ba2-b619-20161e42c9da",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1803866378.862177,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796090378",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798682378.862207,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_vt_shop",
+    "value": "1396",
+    "domain": ".www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_vt_user",
+    "value": "1357921153497504_1_false_false_false_false_0",
+    "domain": ".www.cartier.com",
+    "path": "/",
+    "expires": 1827626388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "CYB_AB",
+    "value": "0",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796263180,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cybSessionID",
+    "value": "1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796133580,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "CYB_ID",
+    "value": "1357921153497504",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796133580,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cybINC",
+    "value": "1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796096140,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "item-list",
+    "value": "%5B%7B%22itemListid%22%3A%22CRL3002039%22%2C%22itemListName%22%3A%22Product%20listing%20pages%3A%20Product%20listing%20-%20%2Fen_us%2Fbags-and-accessories%2Fcollections%2Fpanthere-c-de-cartier%2F%22%7D%5D",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_sz",
+    "value": "E4D9362733140FCE73D508FCD92726CC~YAAQ5lYOF2/tMPGhAQAAL1hULwKedHmy62sL0pp3YnDGech0xYk9Ttc9+bVOKmNc9fJ3E6/j/aKPzVSMgp/wiOnPoEOcTNOxUtb3od0zmEfz8spRn0lqPY6wBdfA/wpkYTmu7Qx5sxXgllMmOoWA7LzSPsmJY17BUMGxam2kJxQyFEYu9BJ+nxElv/+Ol7N5+jEmcb6Np2n6Av/GQt1D4MELHSjhnxFIqBhNReop6U0RIzs7w+YLNfTtcI3kJeRUVLi0g7teduPyxnITX7Qus60BSSy8WMSqKp/ARv5TmuII3jIoI/V7+imodQ9Gv21dEDU6HVsnn/z3OMuLLbki1Ui+NIIsopfN2QM++KKI4FVe7GRO8M1auY4fUO4DKxC/Tb/pPE+g8y/tqP5lH76z9Oie6HzWwwoucUI2k/V6SJpXgIqBWx2pZQLTvXc+ZJZC7PKFnworuAScjZ+/OlwUWJXGRDBP0XxMqht/FFoRog==~4339001~4338756",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796104741.410955,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ABTastySession",
+    "value": "mrasn=&lp=https%253A%252F%252Fwww.cartier.com%252Fen-us%252Fhome",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796092187,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_abck",
+    "value": "311265AD4082B3C7341F5805C05CFB79~-1~YAAQ5lYOF8PuMPGhAQAAV1tULxGEQnB1A4Nv2EVMuwANI3V6YUq9XkwkmwgVOBXPVs0vbviGBfNGzlxvXkFiBTqLrB4TOWKXjdtd+x3s/K9v+6GQdTkjsbh+KCbl7oL3bucE81k8YS+Ca+ZGuoyfz4jocBJ+6C5yx99Ue/ijv1pLHLDmsjbSx552h++dkfGW1JuKQG319snetiqLSQu/l6yn8AowT2INGzrUzzd6qraqyPOIZRAtYlg+a2lFYTPqLJ9DMVTvlMYUqsOlhnyI+76yb6ncphlfh7BFn87DWVRjpJmnSB8Dafl91QaHcRSDaPi/tJ3SPlHZSg4AVLZWSefIHihgo5/rTJLyMfrKBGPbnha5a1TelC6Wc62HVLNDL3DGJ9ypfy+frlEd6XOr3RCmz08SY5LGdDOxrlUfwmvYG8m0sH8+tOjDsuE1evXvZ460yt9Bvth3B7Dgd1PUVSHze6XBAou+LZjYkPYXCcDU36IL8R5UWPF1MWQoU5IV4C1VqOd0Ha94MrqtgCVdKPBgVzOzQLEDnWiXhKfXdJx4k4CdMeAIfZnZRMDJfDcazV7GbtRhIE+Uw1iPxFGN9RX5PhLb+IALOzcdboRpsECeyIMZiptUZ/ga8Y38bWEW5NRM/bK8ko7IoMeV01jvkbzJTQMjmcMJYxIXPCZpB1/jXkauvE0MaBjESXnpFBQ2zCLgrLR13MuQAHiir2Vj2nl2vauULD8cyot5JGPWEY0RNZfTppt3wGW192X1aAf0wBz7aFbUSU3wEbj7gTLiFoyGT8H/4ijV/xVYKoivbHYFqv1Q3ukhZfp6BzjZ9asB/HHDYcneAgwcGnYjuo+cZY5FC+tx6T64ZOSkwsjpV5pC3A1R4xohQ37jpTZyxRslbUHP7xCzex2o0QHONisr3e3uyxVVrJThenaMb4c/rI1zJ9ZmKxQ4SvVotAm5v6Nfm5etqg==~-1~-1~-1~AAQAAAAG%2f%2f%2f%2f%2f5xLark95VHDpk6bLqB9IunK1jR7cr32xkh3ypNAHbo%2fvihCHZj2eKpac8pgYtPQu6XlIgu%2feVxav5m+fGZRkvU+eXJyf3+RjQTQ~-1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1827626387.257828,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ABTasty",
+    "value": "uid=v1ajtwgks115sjf1&fst=1796090342935&pst=-1&cst=1796090342935&ns=1&pvt=3&pvis=3&th=1710221.0.1.1.1.1.1796090375413.1796090375413.0.1.-2.0",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830218342,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cq_bc",
+    "value": "%7B%22bgtj-CartierUS%22%3A%5B%7B%22id%22%3A%22CRL3002039%22%7D%5D%7D",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1798682387.89991,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_XWMVLWF79R",
+    "value": "GS2.1.s1796090346$o1$g1$t1796090387$j19$l0$h0",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786387,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_scid_r",
+    "value": "wWrbHqV4F0x6c8iPGsjJUaT_l6jRCRaW1bDWkQ",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830218387,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetsid",
+    "value": "ca77e490ed2a11f18cac33b22d7eeeb0|nurxvo|2|gbm|0|2526",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796176788,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_pinterest_ct_ua",
+    "value": "TWc9PSY2Z2xGN01MZUxYTW9UT0hlSjZLMVdZM0VGMXV1My9DTWVFckxTZVB1UVpRS0tnTVA4TklaUTNGODF3TnBVQXhDbThqT2xvb0N4blgrZkNJcW9PQVpxRFhWQnVnNU11MFI1TnBiTWZZQTZKVT0mQUcveUZJZUVCa0o1bjhUUVFHTjFCYmp6MWRRPQ==",
+    "domain": ".ct.pinterest.com",
+    "path": "/",
+    "expires": 1827626388.185464,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ttcsid_C70ASRVOUAG086PM0NNG",
+    "value": "1796090346873::dsi22dqXAXRKH3Df_x0w.1.1796090388447.1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetvid",
+    "value": "ca782500ed2a11f1b35c3530aa9676d0|1qk5vyr|1796090388456|3|1|bat.bing.com/p/insights/c/q",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786388,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "kampyleSessionPageCounter",
+    "value": "3",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626388,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDCPM",
+    "value": "CAESFwoIYXBwbmV4dXMSCwi8__z3ltbnPxAFEhUKBmdvb2dsZRILCNqGifSW1uc_EAUSFgoHcnViaWNvbhILCNCoifSW1uc_EAUSFQoGY2FzYWxlEgsI4LC_oZnW5z8QBRIYCgliaWRzd2l0Y2gSCwjS1r-hmdbnPxAFEhcKCHB1Ym1hdGljEgsIkojAoZnW5z8QBRgFKAYyCwj8x4utsNbnPxAFWgdqZGN4NmxuYAF6CQoFdGllcjMQAQ..",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626388.595062,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "anj",
+    "value": "dTM7k!M4/8D>6NRF']wIg2C$SeU(K$!fst<#h-VuPlZ[C[-kX-cyF-U",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866388.609169,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "inside-us4",
+    "value": "241883453-f6eef8b76e4515121acf6d11db06f6e8ed893840373f4c9896f453a454749894-0-0",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1827626388,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "forterToken",
+    "value": "e3ea09804fa34a039d270c3b30478b5c_1796090387219__UDF43-m4_25ck_",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1830650389,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBTGCORS",
+    "value": "x0A1SKKu+7er3iXzSW7xZFYS5RbuN5x7FlfMRC/ge0Beqfu3GVQzAUx34bz/b1372kx/3T11txqvSxWG9Dudx23Yc6xoafRDGCo5s9979WwTdkhF+fojYNnPwhfv5SgIMm123BcoHwECgFunuvSRNWrWsiaP3M7Pnwxix78J6pPYw6AelMc=",
+    "domain": "richemontintlsa.germany-2.evergage.com",
+    "path": "/",
+    "expires": 1796695189.288444,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1796090346874::nRS4M5LnlBZGBtizhHgi.1.1796090388447.0::1.39149.41279::39097.4.596.4518::42722.45.252",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1829786390,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_dd_s",
+    "value": "aid=de4dc86d-51ee-4450-ba71-e64f6f1b2659&rum=0&expire=1796091290180",
+    "domain": "www.cartier.com",
+    "path": "/",
+    "expires": 1827626390,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "bm_sv",
+    "value": "0A89FEA1FBC138D149517B1BD64F75BD~YAAQZlUXAnJawvyhAQAA9WZULwLddNl5VR0hH+87R2dIrgMibJKjhSyfGVwDsV1od2ymOfqOc7I38zwA/NA76+Zkosa42UtTsGXuJ9GzW1JLQOcrM+ULHSHAVyNgodZpdJ7LKIgAI9gA7ldx76IMcZnSDSnl2bmol7oeb5eVAI4qv9PJpIqDGlLE8kuMxDeQ4OoRU+paBMzlU9Azvb6VacYng368kZyU/L+yM3lC/bp+9K4HSV+5M2XUN+axM9z8Mr4NnCRCAdec~1",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796097543.224254,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "RT",
+    "value": "\"z=1&dm=cartier.com&si=fcd8d1f5-3bbe-41b0-b061-d3db4b0169f9&ss=mx41tchf&sl=3&tt=emn&bcn=%2F%2Face8bc7c.akstat.io%2F&ld=1285\"",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1796695190,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "pixlee_analytics_cookie_legacy",
+    "value": "%7B%22CURRENT_PIXLEE_USER_ID%22%3A%22f8d43bfb-d75e-8380-915d-6a2dbad11ff8%22%2C%22TIME_SPENT%22%3A0%7D",
+    "domain": ".cartier.com",
+    "path": "/",
+    "expires": 1798682399,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

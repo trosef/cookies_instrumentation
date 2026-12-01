@@ -1,0 +1,51 @@
+{
+  "website": "http://www.cbre.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-01T02:05:43.527Z",
+  "endTime": "2026-12-01T02:06:53.787Z",
+  "requestCount": 175,
+  "cookieCount": 19,
+  "beforeConsent": 20,
+  "afterConsent": 21,
+  "returningVisit": 19,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 2,
+    "retained": 19,
+    "addedCookies": [],
+    "removedCookies": [
+      "SM",
+      "_cfuvid"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:05:55.123Z",
+      "cookieCount": 20,
+      "requestCountSoFar": 69
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:06:35.952Z",
+      "cookieCount": 21,
+      "requestCountSoFar": 126
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:06:47.248Z",
+      "cookieCount": 19,
+      "requestCountSoFar": 175
+    }
+  ],
+  "errors": []
+}

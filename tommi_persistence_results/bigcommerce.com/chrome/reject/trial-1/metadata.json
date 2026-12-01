@@ -1,0 +1,53 @@
+{
+  "website": "http://www.bigcommerce.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-01T01:57:21.539Z",
+  "endTime": "2026-12-01T01:58:35.664Z",
+  "requestCount": 798,
+  "cookieCount": 35,
+  "beforeConsent": 51,
+  "afterConsent": 39,
+  "returningVisit": 35,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 4,
+    "retained": 35,
+    "addedCookies": [],
+    "removedCookies": [
+      "_cfuvid",
+      "SM",
+      "bc_analytics",
+      "bc_analytics_session"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T01:57:33.641Z",
+      "cookieCount": 51,
+      "requestCountSoFar": 292
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T01:58:18.510Z",
+      "cookieCount": 39,
+      "requestCountSoFar": 609
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T01:58:30.537Z",
+      "cookieCount": 35,
+      "requestCountSoFar": 798
+    }
+  ],
+  "errors": []
+}

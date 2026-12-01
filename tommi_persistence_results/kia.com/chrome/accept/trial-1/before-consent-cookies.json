@@ -1,0 +1,910 @@
+[
+  {
+    "name": "lr",
+    "value": "94d8f3d8fb36f4b610ecd4542c6801a08f86158f78dd6adc0d4d6ffffb8b72474873a8ac4d227d8d",
+    "domain": ".esm1.net",
+    "path": "/v2/liveramp",
+    "expires": 1798681897.138964,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "wz692Of2aHCt_SbFXXOuW0seQN1eEsHHucspDvKiBpg-1796089890.078061-1.0.1.1-JKkX1IGisHjKjVE3mLJEebI_WghHIL4fN999jrzfJ9tbWhJB3rjMX5elLnp4tHMHdgN.VPuarFDpunBBew2cF694rDU0l7kAxdxavGPiUpVHRG0auUm_cz5M93g_imaq",
+    "domain": ".www.kia.com",
+    "path": "/",
+    "expires": 1796091689.987593,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "__cf_bm",
+    "value": "EcYaV8ozZw0ka39cOevwamL5C7hdYV.w9jXKw4pjUH4-1796089890.4806669-1.0.1.1-4Blc7MFl01zw_QNbci6koxb.yaK0OluGaleaoRO2VfoBeJ6U0kqKx4fRvjd8qn5ciKsWbRnru8aXgoS0VqjoHPxzPItWfGhW9SMHqkR2sjZ0YUKhl_CBm98pTXS8li9L",
+    "domain": ".sitescdn.net",
+    "path": "/",
+    "expires": 1796091690.362069,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.301727679.1796089893",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1803865893,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "3MqtOYwHzSBpXRju3k3hFtyc3pw.1796089893785",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1829785893.684986,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1829785893,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01M8QMSMZDEZFG39QEP0YRSK9N_.tt.1.1796089893869",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1829785893,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_pin_unauth",
+    "value": "dWlkPU56azVObVU0TVdFdE1EazBNeTAwT0dVMkxUZ3hZVEV0T0RSaU9EVmxOakUyWkRRMw",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1827625894,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "UEcaBEnUBk2X7GqfNG9BMS2pE38NCImn2xnCQMJOC5x3PWM5OjnZV9YUzQZtfWt6zIzBdbh7IZQFKkHdP0JaGZ12nNje-rE4RJ8xvQ4l2EE.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803865896.686339,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "9009671088757220049",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803865896.686368,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ANON_ID",
+    "value": "aYnuBsyKalZbobWm8ZaGyPqr6IGSODeECo4HtUruXmUjusBDiYmjZcdPBRt7YVXFOZaj7pMNEGvSAZdfok3e2mgnJ2piSRZcWFyFW1rtJcvO9eWdki",
+    "domain": ".tribalfusion.com",
+    "path": "/",
+    "expires": 1803865894.516412,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "anj",
+    "value": "dTM7k!M4/YEVNsVF']wIg2E>6d<i#y!]tbPl1Mis([?psUadBmN`ut5VC@)-XtqA_a]F1VNYyZF%Xn:4<QG=%9sk@3@'s>TJ[mDT",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803865894.594438,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sfid_bbce",
+    "value": "{%22anonymousId%22:%225142a90c22053d88%22%2C%22consents%22:[{%22consent%22:{%22status%22:%22Opt%20In%22%2C%22purpose%22:%22Tracking%22%2C%22provider%22:%22DataCloud%22}%2C%22lastUpdateTime%22:%222026-12-01T01:51:34.674Z%22%2C%22lastSentTime%22:%222026-12-01T01:51:34.677Z%22}]}",
+    "domain": ".www.kia.com",
+    "path": "/",
+    "expires": 1830649894.677968,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1668015996.1796089896",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830649895.803928,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid_C7PI4O39OPOOJ4K3V7P0",
+    "value": "1796089893872::3CukU8XVdoniQ87Qx37C.1.1796089895844.0",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1829785895,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1796089893873::JLPCF7LKzA0dAAwI_oD9.1.1796089895844.0::1.-4197.0::0.0.0.0::0.0.0",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1829785895,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_pinterest_ct_ua",
+    "value": "TWc9PSYxeGJ4NmxZSnFoZ2tIUEI1Sy83VTkrNmQ2bDUzaTFCamkrVzkyUmlrVCtIcElqaURrZDAxRlRxNmFPS2VJNUdmVExhOS9QU05NdVlDZUorMXBhYnpwOXExMVlqUTdmaDkrVnNCakJQQVlRTT0mYUhLRjFqTTIrZTdMT3dwVzBJMW1pNW1xRCtVPQ==",
+    "domain": ".ct.pinterest.com",
+    "path": "/",
+    "expires": 1827625895.939678,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_rdt_uuid",
+    "value": "1796089895992.325f18b9-4638-4de4-a8a4-325f0d1b4865",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1803865895,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUnM7vRXWIj0Rzmb1HRM296lgNVJettL9EhvzWD_Olva_0BtpJDeJCMTMlO3JmY",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830649896.084674,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pxa_id",
+    "value": "XvEkIPoUYuHEgpHJi0XvWrQA",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1827625896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cdlPrivacy",
+    "value": "%7B%22targetOptOut%22%3Afalse%2C%22saleOptOut%22%3Afalse%2C%22synced%22%3Atrue%2C%22status%22%3A%7B%22targetOptOut%22%3Afalse%2C%22saleOptOut%22%3Afalse%7D%7D",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1827625896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cl",
+    "value": "yzxHZtVJzRL0KnSIPZf85BOE",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "pxa_at",
+    "value": "true",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1798681896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MUID",
+    "value": "0734037EF73163C53D7D1B5CF66A62E3",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829785896.212322,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796694696.212399,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rbu",
+    "value": "01a22f4c-dda8-71d7-9a9e-5470efc44b64",
+    "domain": ".reddit.com",
+    "path": "/",
+    "expires": 1829785896.239007,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "DotomiConsent",
+    "value": "UNSPECIFIED",
+    "domain": ".dotomi.com",
+    "path": "/",
+    "expires": 1830649896.24832,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "DotomiSync",
+    "value": "0$20788$20788$41440-0#98193-0#26481-0#9252325-0#17100-0#15900-0#96431-0#12783-0#",
+    "domain": ".dotomi.com",
+    "path": "/",
+    "expires": 1796953896.248411,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "DotomiUser",
+    "value": "116508910612636973$0$1898624104$0$1$0$1796089896028$1796089896365",
+    "domain": ".dotomi.com",
+    "path": "/",
+    "expires": 1830217896.248428,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".dotomi.com",
+    "path": "/",
+    "expires": 1830217896.24846,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "DotomiSession_83396",
+    "value": "2_1796089896364$442608910801107403$861968882$1796089896365",
+    "domain": ".dotomi.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDID",
+    "value": "f49a37ac-c69e-41c7-952c-60d9973ba51b",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827625896.732282,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_uetsid",
+    "value": "bdf622a0ed2911f1bef07f667eef55b5|1ilcezl|2|gbm|0|2526",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1796176296,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dtm_token",
+    "value": "AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830217896,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dtm_consent",
+    "value": "UNSPECIFIED",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830217896,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_mlcp",
+    "value": "MLCP.1.1796089896323.726369769",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830649896.324,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_mlss",
+    "value": "W3sicGl4ZWxJZCI6InB4bC1EUUhnTkNJTiIsInNlc3Npb25JZCI6IjE3OTYwODk4OTYzMjRfOTQ0ZGRmZTZmZDY1NDcwNyIsInNlc3Npb25TdGFydFRpbWVzdGFtcCI6MTc5NjA4OTg5NjMyNCwic2Vzc2lvbkxhc3RBY3RpdmVUaW1lc3RhbXAiOjE3OTYwODk4OTYzMjR9XQ==",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830649896.324797,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_mlcs",
+    "value": "MLCP.1.1796089896329.1",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830649896.329146,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dtm_token_sc",
+    "value": "AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd9x",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830217896.445574,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetvid",
+    "value": "bdf66280ed2911f1aacae1c565396783|sc35k|1796089896444|1|1|bat.bing.com/p/insights/c/t",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1829785896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "i",
+    "value": "5db872b5-8d7c-4a93-aff8-446016ba4bb4|1796089896",
+    "domain": ".openx.net",
+    "path": "/",
+    "expires": 1827625896.497124,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pid",
+    "value": "4703624974060040115",
+    "domain": ".smartadserver.com",
+    "path": "/",
+    "expires": 1803865896.612914,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TestIfCookieP",
+    "value": "ok",
+    "domain": ".smartadserver.com",
+    "path": "/",
+    "expires": 1830217896.612951,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "csync",
+    "value": "155:AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d",
+    "domain": ".smartadserver.com",
+    "path": "/",
+    "expires": 1798681896.612978,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1803865896.668305,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX41JTUW-A-61OW",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827625896.668187,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX41JTUW-A-61OW",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827625896.668228,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "abc",
+    "value": "XvEkIPoUYuHEgpHJi0XvWrQA",
+    "domain": ".esm1.net",
+    "path": "/",
+    "expires": 1827625896.655394,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SCM",
+    "value": "b019f13ccf",
+    "domain": ".smaato.net",
+    "path": "/",
+    "expires": 1797904296.653291,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SCM1099",
+    "value": "b019f13ccf",
+    "domain": ".smaato.net",
+    "path": "/",
+    "expires": 1797904296.653326,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|DCZX7U+ovEdQIoI4AX/iVqXZVV0YR+I6JYLnkhpDnesh0O4EZoEH2pFHLAyZXHjfdZAR8RHiDS+M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLt4XadF5LnPrQRhMq/xAqsqsiD+KXWyhNnj4EcbsK2KF/cvEI5yKk+wweJ0Jmvi3i5bOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827625896.668089,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|DCZX7U+ovEdQIoI4AX/iVqXZVV0YR+I6JYLnkhpDnesh0O4EZoEH2pFHLAyZXHjfdZAR8RHiDS+M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLt4XadF5LnPrQRhMq/xAqsqsiD+KXWyhNnj4EcbsK2KF/cvEI5yKk+wweJ0Jmvi3i5bOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827625896.668268,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "KRTBCOOKIE_32",
+    "value": "11175-AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d&KRTB&22715-AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d&KRTB&23519-AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d&KRTB&23970-AQAHJXd0l7n4ygEyYZjzAQBExQABAQCjLk3dXQEBAKMuTd1d",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1803865896.674638,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796089896",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798681896.805311,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TEST-COOKIE",
+    "value": "YES",
+    "domain": ".inmobi.com",
+    "path": "/",
+    "expires": 1827625896.68573,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mlcwc",
+    "value": "eyJ2ZXJzaW9uIjoxLCJwYXlsb2FkIjoiOXoyeFBkd3RQUTAvM0UyaGp5bXBMRXNncm5RNTlyWDROQ2VFaHBoa2xJNS9vQnM2NzNRNVNJVGgwZk9EY0wvK1FvNldDdmxNcWtySDI3d2d1dk03MVN2U1ZhVmVDOVppdEJZVTNsYzRyeVZMYWVHcExlUkZ2cGkxMmZGTEhHWEpQcEh4eHg1SE9NbGR6YlJVUjJHVnc3VmFxcG54bGdsMG9nWlpZR2xLOGJuQ0g1TVlpR1hITXF1bG9RUHpiditzUnBkV29Hd2RRRjJGaGJWcURzYUJkVStUWElOK2lMY01rOVpEZVczWXUvZGhGUVFVSm53d05Zd004QWNaMnlRPSIsIm5vbmNlIjoiV0tKUXBwSmc0bVVoQlA4VCJ9",
+    "domain": ".moloco.com",
+    "path": "/",
+    "expires": 1827625896.731346,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDCPM",
+    "value": "CAESFgoHcnViaWNvbhILCNSDjar11ec_EAUSFwoIYXBwbmV4dXMSCwje9Oqt9dXnPxAFEhUKBmdvb2dsZRILCO7Bqq311ec_EAUYBSACKAYyCwjA34_Xi9bnPxAFWgc5MHZ1ZXphYAF6CQoFdGllcjEQAQ..",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827625896.732311,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "iid",
+    "value": "ID5-7-03603c0e-131b-4054-aefc-1e82af174ea4",
+    "domain": ".inmobi.com",
+    "path": "/",
+    "expires": 1827625896.734041,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t_gid",
+    "value": "rtbh-a7d1744c-5672-49a4-909f-dfd6158cca12-tuct1207ada8",
+    "domain": ".taboola.com",
+    "path": "/",
+    "expires": 1827625896.767579,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t_pt_gid",
+    "value": "rtbh-a7d1744c-5672-49a4-909f-dfd6158cca12-tuct1207ada8",
+    "domain": ".taboola.com",
+    "path": "/",
+    "expires": 1827625896.767612,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kia.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1796089896782.829721720579399456",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1803865897,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "KRTBCOOKIE_1208",
+    "value": "23454-nV8KTC0SSiaGqaNhY8UBcw",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1797299496.80523,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMID",
+    "value": "aw4oKMAoJTcALP-0AR1xzAAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827625896.896496,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "1694",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803865896.822204,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "1694",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803865896.896528,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rlas3",
+    "value": "NL+xNPaEyvBiN9ldktdjvXwOf0w6Rhg1ekw2auwH8wo=",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1827625896.925194,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pxrc",
+    "value": "CKnQuNgGEgUI6AcQABIGCOLrARAA",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1801273896.925245,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "0fqOwcdo5qQw4uVs5..BrDigp...1.0.BrDigp.AWe2fEfl4Ftz_L1rEBVGdrALTrM",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1803865896.925496,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lv",
+    "value": "2026-12-01 01:51:37Z",
+    "domain": ".bluecava.com",
+    "path": "/",
+    "expires": 1801273896.940417,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "acx",
+    "value": "dhttx|^g8z+Zg==|KMKsok1P3wg=|$ipatx|^g8z+Zg==|0sKsok1P3wg=|$pt|^H4sIACkoDmsA/w3B0QmAMAwE0F3yH8j1Qto6hSsYrSA4gKDuru/dQktuSNeVtiswUtPp6sWwrLBffebjGqdMEuxEtIhejcUbTN4PL1ti+UMAAAA=|$rx|^2363193928018373097",
+    "domain": ".bluecava.com",
+    "path": "/",
+    "expires": 1801273896.940459,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "idx",
+    "value": "dxx|^299865b2-2176-48c3-b29a-9f9ec304a1f0|$mx|^723a314a-f05e-4560-b672-0f909942ca22|$rn|^",
+    "domain": ".bluecava.com",
+    "path": "/",
+    "expires": 1801273896.940475,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ssx",
+    "value": "",
+    "domain": ".bluecava.com",
+    "path": "/",
+    "expires": 1796176296,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pxa_bc",
+    "value": "299865b2-2176-48c3-b29a-9f9ec304a1f0",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1796349096,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_y2",
+    "value": "1%3AeyJjIjp7fX0%3D%3AMTc0OTg2MjMwNA%3D%3D%3A99",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1827625896,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "akaalb_pixall_prod",
+    "value": "1796091697~op=ddc_ana_pixall_prod:eng_ana_pixall_prod-pico-us-east-1|~rv=28~m=eng_ana_pixall_prod-pico-us-east-1:0|~os=6aafa3aac97a52a58cd06655a170720e~id=7fb20cd4b1d9bd2599786c7cea4444d3",
+    "domain": "pixall.esm1.net",
+    "path": "/",
+    "expires": 1796091697.139135,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pxa_bc",
+    "value": "299865b2-2176-48c3-b29a-9f9ec304a1f0",
+    "domain": ".esm1.net",
+    "path": "/",
+    "expires": 1796349097.139106,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_3ci",
+    "value": "bea93bc0-ed29-11f1-aefa-ef7d9a0a91a1",
+    "domain": ".alcmpn.com",
+    "path": "/",
+    "expires": 1827625897.223549,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "DSPR",
+    "value": "%7B%22mcr%22%3A%7B%22t%22%3A%2220261201%22%2C%22u%22%3A%22nV8KTC0SSiaGqaNhY8UBcw%22%7D%2C%22v%22%3A1%7D",
+    "domain": ".ds.kakao.com",
+    "path": "/",
+    "expires": 1803865897.345093,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sda3pc",
+    "value": "fzcu6dmwmkt9",
+    "domain": "tagging.shiftdigitalapps.io",
+    "path": "/",
+    "expires": 1827625897.479372,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "barometric[cuid]",
+    "value": "cuid_6b0e2829-4a3d-4d71-b73c-d6dc4ecbb479",
+    "domain": ".trkn.us",
+    "path": "/",
+    "expires": 1827625897.541261,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sdts",
+    "value": "1geo7ycxluxw4",
+    "domain": "tagging.shiftdigitalapps.io",
+    "path": "/",
+    "expires": 1827625899.758595,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga_5PCDXE2SGQ",
+    "value": "GS2.1.s1796089893$o1$g1$t1796089895$j60$l0$h0",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1830649897.874279,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "DSPR",
+    "value": "%7B%22mcr%22%3A%7B%22t%22%3A%2220261201%22%2C%22u%22%3A%22nV8KTC0SSiaGqaNhY8UBcw%22%7D%2C%22v%22%3A1%7D",
+    "domain": ".ad.daum.net",
+    "path": "/",
+    "expires": 1803865898.187718,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_lr_geo_location_state",
+    "value": "AL",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1796262698.518419,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_lr_geo_location",
+    "value": "US",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1796262698.518445,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "clinch-sid",
+    "value": "0042dc10-5c57-42f6-91c8-af43e8865d52~1796089899",
+    "domain": ".clinch.co",
+    "path": "/",
+    "expires": 1798681899.234221,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sda:kia:T1:user",
+    "value": "e4be9c83-da43-4126-958d-d880f68aad33%3A4.0%3A1796089897223%3Afzcu6dmwmkt9!73135fc24ab536d94cd85372b25e5993!j178c2f3r4wc!%3A86905!86905!86905!",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": 1827625899,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sda:kia:T1:session",
+    "value": "1678dfc9-0c96-4fe2-8142-267fed27c582%3AN%3A1796091639469%3A%3Afzcu6dmwmkt9!73135fc24ab536d94cd85372b25e5993!j178c2f3r4wc!%3A1796089897225%3AN%3A%3AKIA%3AKIAT1%3AKIA%3AN%3A",
+    "domain": ".kia.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_yi",
+    "value": "1%3AeyJsaSI6bnVsbCwic2UiOnsiYyI6MSwiZWMiOjUsImxhIjoxNzk2MDg5OTAwOTYxLCJwIjoxLCJzYyI6NH0sInUiOnsiaWQiOiJmOTJjYTQ1ZC0zNDQwLTUzNzUtYjMxOC0xNTI4Yjg0YTkyZDEiLCJmbCI6IjAifX0%3D%3ALTE4MDY5MDc0ODg%3D%3A99",
+    "domain": "www.kia.com",
+    "path": "/",
+    "expires": 1827625900,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]
