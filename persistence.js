@@ -157,31 +157,6 @@ function compareCookies(before, after) {
 
         saveJSON(`${label}-cookies.json`, cookies);
 
-        try {
-            const storage = await page.evaluate(() => ({
-                localStorage: Object.fromEntries(
-                    Object.entries(localStorage)
-                ),
-                sessionStorage: Object.fromEntries(
-                    Object.entries(sessionStorage)
-                )
-            }));
-
-            saveJSON(`${label}-storage.json`, storage);
-        } catch (error) {
-            errors.push(`${label} storage: ${error.message}`);
-        }
-
-        try {
-            await page.screenshot({
-                path: path.join(resultDirectory, `${label}.png`),
-                fullPage: false,
-                timeout: 10000
-            });
-        } catch (error) {
-            errors.push(`${label} screenshot: ${error.message}`);
-        }
-
         checkpoints.push({
             label: label,
             timestamp: new Date().toISOString(),
