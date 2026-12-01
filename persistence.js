@@ -9,6 +9,7 @@ const TRIAL = process.argv[4] || "1";
 
 const INITIAL_WAIT_MS = 10000;
 const AFTER_CONSENT_WAIT_MS = 10000;
+const AFTER_BROWSING_WAIT_MS = 10000;
 const RETURN_WAIT_MS = 10000;
 
 if (!WEBSITE || !["accept", "reject"].includes(CONDITION)) {
@@ -203,6 +204,8 @@ function compareCookies(before, after) {
 
         await openBrowser();
 
+        console.log("Waiting 10 seconds...");
+
         await page.waitForTimeout(INITIAL_WAIT_MS);
 
         const beforeCookies = await saveSnapshot(
@@ -213,7 +216,17 @@ function compareCookies(before, after) {
 
         await ask("Press ENTER after making your choice: ");
 
+        console.log("Waiting 10 seconds...");
+
         await page.waitForTimeout(AFTER_CONSENT_WAIT_MS);
+
+        console.log("\nYou may now browse the website.");
+
+        await ask("Press ENTER when you are finished browsing: ");
+
+        console.log("Waiting 10 seconds...");
+
+        await page.waitForTimeout(AFTER_BROWSING_WAIT_MS);
 
         const afterCookies = await saveSnapshot(
             "after-consent"
@@ -229,6 +242,8 @@ function compareCookies(before, after) {
         console.log("\nVISIT 2: RETURNING VISIT");
 
         await openBrowser();
+
+        console.log("Waiting 10 seconds...");
 
         await page.waitForTimeout(RETURN_WAIT_MS);
 
@@ -272,6 +287,7 @@ function compareCookies(before, after) {
             waitTimesMs: {
                 initial: INITIAL_WAIT_MS,
                 afterConsent: AFTER_CONSENT_WAIT_MS,
+                afterBrowsing: AFTER_BROWSING_WAIT_MS,
                 returningVisit: RETURN_WAIT_MS
             },
 
