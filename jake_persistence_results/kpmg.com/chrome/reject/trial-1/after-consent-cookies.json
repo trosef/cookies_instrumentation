@@ -1,0 +1,84 @@
+[
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-02T21:44:23.942Z",
+    "domain": ".kpmg.com",
+    "path": "/xx",
+    "expires": 1827783863,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Wed+Dec+02+2026+15%3A44%3A24+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=76e34dae-08c8-499d-a3b5-b553cf1c12b0&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0003%3A0%2CC0002%3A0%2CC0004%3A0&fclco=&lastConsentTs=1796247863&intType=2&crTime=1796247864672",
+    "domain": ".kpmg.com",
+    "path": "/xx",
+    "expires": 1827783864,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gig_canary",
+    "value": "latest",
+    "domain": "cdns.gigya.com",
+    "path": "/",
+    "expires": 1796248428.662461,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "affinity",
+    "value": "\"7ca9fe84eb0e7449\"",
+    "domain": "kpmg.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gmid",
+    "value": "gmid.ver4.AtLtGxs46Q.g6iT7gaaB9rh5XrPdAxoFQAfnSoJrxUZS3E2VJJh1o17pWnelBBnH0UvIf-dxZ5a.uytbhdOvD1zXkTGPfbuH9zsEFA9IFq0EzxGlxyk_Gt5jydKRxxVr7PHhV2L0d_TVASyWg1x_cLnOMjSley3DwA.sc3",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827783830.783465,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ucid",
+    "value": "0jldiUQTu6xyQEgh_c46bA",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827783830.783525,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "hasGmid",
+    "value": "ver4",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1811972630.783551,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+    "value": "login_ver4",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1827783829,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

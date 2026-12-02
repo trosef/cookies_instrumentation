@@ -1,0 +1,282 @@
+[
+  {
+    "name": "HMCORP_locale",
+    "value": "en_US",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1811799527.879511,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "HMCOUNTRY_name",
+    "value": "United States",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1811799527.879559,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_so",
+    "value": "55CD9AA72AF76C5660BCCC4636A394FEF9912B729AA0E2FA3D94059AC3750865~YAAQhV0auKfA3QmiAQAA7SGyOAl9ZBHLoq+hc/vPJUd7yEnHeQe4HUx7dcmO6QdzgA16XFlpWe1KI2OBOaRNxzE3UsujpQvQFzA/FhKgIDNRI3X8qrZ6S5AB8+5Nj1Mo0OfodF6c0jzpJOy6DnqxxuPSLInHNtWH/6s1iK37NwHfjYfpJDbM7BbOpFwIUd5Fec5WfT8sNyOTM1PoT1xFtb5G/zdN+AbbsFo41TTZp7wslwHq0Fn802Fn5ViuqXIJmMVgxjHMX03ci6ArDJaVGjaQmxqs15oO+j9AX8fjDbP07mP5POUC9ca96P4qWJUwACqsUdzTWGOq98Yw3Yirub2eRokV9fbz+5rykjins8XuimcRsIWv+hjqXZbk9IMLl58pvU/ofm91IZqf5cYGr1rL3ykN4zNFBQDYfVfAzSfJ8a4vVE84rdog6VmxicJTy5Yg0nXqOIjBtYUfvDKLbghK8XlVrU8=~6",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796333927.87966,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "akainst",
+    "value": "AM",
+    "domain": ".www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AKA_A2",
+    "value": "A",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796251128.445881,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_sz",
+    "value": "B58A09E94644B60F76EC99389936233B~YAAQhlHDF/17uOOhAQAAHiSyOAJ5Qe2Se/G3miIML2fBOkO5FuXR+L7BYR6mMBVPYPTqhG8fv+eqTqvppVhDgF+ujBqForCAI5mSksbSWayoDlFNmYA0OuQH1oyJm2GWs0M04kZnzrVw713K3Ltwn/mR5WWlPg/Q4l2z6y/tJWysAvLGzNgm6V+FsMzdI8PxaCROFDIu1lsiaEYwRJc5u7Pg+kjFUs1zZuSiSynVzk8RaNRTrbTTsRBBFHZ4IxgelF5vdkuogI2HblbGC1cgUiG7B/Q1zdYaCiHLaPZugVkUdVwxUbgJYnzhWi6eyMbkYvmFlVPSU/hQxpMDDTU2QdXv97Lu2pBhthlRDxsvBE4lpUtFxwNmg6gPQhaUzl6GpUP41KodNLzJvAQoKO/U~4337733~3555891",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796261927.44624,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_lso",
+    "value": "55CD9AA72AF76C5660BCCC4636A394FEF9912B729AA0E2FA3D94059AC3750865~YAAQhV0auKfA3QmiAQAA7SGyOAl9ZBHLoq+hc/vPJUd7yEnHeQe4HUx7dcmO6QdzgA16XFlpWe1KI2OBOaRNxzE3UsujpQvQFzA/FhKgIDNRI3X8qrZ6S5AB8+5Nj1Mo0OfodF6c0jzpJOy6DnqxxuPSLInHNtWH/6s1iK37NwHfjYfpJDbM7BbOpFwIUd5Fec5WfT8sNyOTM1PoT1xFtb5G/zdN+AbbsFo41TTZp7wslwHq0Fn802Fn5ViuqXIJmMVgxjHMX03ci6ArDJaVGjaQmxqs15oO+j9AX8fjDbP07mP5POUC9ca96P4qWJUwACqsUdzTWGOq98Yw3Yirub2eRokV9fbz+5rykjins8XuimcRsIWv+hjqXZbk9IMLl58pvU/ofm91IZqf5cYGr1rL3ykN4zNFBQDYfVfAzSfJ8a4vVE84rdog6VmxicJTy5Yg0nXqOIjBtYUfvDKLbghK8XlVrU8=~6~1796247529523",
+    "domain": ".www2.hm.com",
+    "path": "/",
+    "expires": 1798839529,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "QueueITAccepted-SDFrts345E-V3_hmam",
+    "value": "EventId%3Dhmam%26RedirectType%3Dsafetynet%26IssueTime%3D1796247529%26Hash%3D99d1104beb40ce0a00b2ebc2aba0f2161eb1a42901dec9fd9d38e5f36e887c05",
+    "domain": "www2.hm.com",
+    "path": "/",
+    "expires": 1796333929.011547,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "utag_main__sn",
+    "value": "1",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1827783530,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_ses_id",
+    "value": "1796247529778%3Bexp-session",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__pn",
+    "value": "1%3Bexp-session",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dep_sid",
+    "value": "s_9933317466745354.1796247529782",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dep_testdata",
+    "value": "normal",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249329,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__ss",
+    "value": "0%3Bexp-session",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "INGRESSCOOKIE",
+    "value": "1796247530.946.53.744699|ce11af63eaca573be5110d180bb330ca",
+    "domain": "www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "JSESSIONID",
+    "value": "70D5927B1AEE7A68F56CF777CB1DC7F5B66CA8B7706E4F13CD0F96DB881E73D40579EDFC208647BF4497EC6B179FBDF03D32E02B32A774BD979DF33257A70833.hybris-ecm-web-56977b9684-9tmq9",
+    "domain": "www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "userCookie",
+    "value": "##eyJjYXJ0Q291bnQiOjB9##",
+    "domain": "www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "akavpau_www2_en_us",
+    "value": "1796247830~id=e53811e288bbcfb495b06ec355dafe56",
+    "domain": "www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bm_sv",
+    "value": "14B64FD02E95887039C35DD3046214F7~YAAQhlHDFyR+uOOhAQAAPSqyOALMjI3CRmqeF1+XQkZUO43GAol2zkQ6zhbnzZ3Ytz0tx+pPQMdHRzypXIt6Cu0oWzSvcpmc0b+Ta6SYGKSy7OZyC7f+Y5xM3/o/6+CdGSP4oNtA2xM4YYByq+AvqfZs3Czym4VFlrWp2ClBM5+rxolELLmlsCRB7aJFUd4I676eBc1BbQqK5U8BZL8xAXiqCX0XKc/64lEHpR0P9rE3JAmQSsDSYdkjx3c=~1",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796254730.011667,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "akamref",
+    "value": "",
+    "domain": ".www2.hm.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ak_bmsc",
+    "value": "A2BEFF7168C23C17BBAEA722F56A445F~000000000000000000000000000000~YAAQhlHDFzR+uOOhAQAAfiqyOAJQHuIvTOuwoa7BVC4oTdSnVxCKn3RoHpE5kAq90KjjAw+/SRNg3Du1gbOwo7uKGbh6QEjqGzcMsXG0VUu3+4dqK+xeuLnwD9ygiX6TH/bpBlbu6z2/hbThml+IxlXhUPE326Q4vIpDtPhzdrbK/RtZA9GoxNo/wb5pkvDaUMocnWOqpMH5/1iyFqO1BopR755N3p7a3CIcU0pavF+ngmcOuAx8ZuBmBT84iweMAcfuPyXOprQWr6OgAstctq+2OUd8plMD0mYb7Je4Hans258n9nKNows/FJM4Eitiy4gbqxCR0MSma1QLw/V0hatbK3R7BUtzsOnNhulhbMHbP9PEf90CrQuUlcimnUxgnsNQZfVx6/hh7rj1Nsc/uUgozuxl40SGqz6YcaxLo5P+ep862j+EadqvLMQDao77d44Vp1tTUClzTklDSmll/0eccrmOa3AeCjC71Cm1pE49BzvrXn/7amzs2xTs",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796254729.077485,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "RT",
+    "value": "\"z=1&dm=hm.com&si=15bd703a-3a39-401c-aa49-aacd74440579&ss=mx6neeo0&sl=1&tt=1yp&bcn=%2F%2Facea189b.akstat.io%2F&ld=1ys\"",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796852330,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "HMCORP_locale_autoassigned",
+    "value": "false",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1812015530,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__se",
+    "value": "6%3Bexp-session",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__st",
+    "value": "1796249330933%3Bexp-session",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dep_exp",
+    "value": "Wed, 02 Dec 2026 22:08:50 GMT",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1796249330,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_abck",
+    "value": "F0A38ED18812E7BBF7090894672CF5A6~-1~YAAQhlHDF5N/uOOhAQAALy6yOBFphw2joAvL5EWAt3+XlJixd9cri/oSLv/GrLdGxV2UAFDTTMfPd8av7vpjyUxc6pV4Oqetvf8HTFo3Wr/S0SKQ+sctyEqPcsDqfz8nWXjPeC3SbfZEyoQEjFSWS3wpccY6JfZDiZYaVjPr6y5BmugNQUUsAHaRR9yZC+DDEZF2NkSIlLJinV/ywsNXHEXmfaEdAJ2pOfaBYdKtUjDzyLVL7BhmUFjxUm+CnBEmICznhZ4HUNKTyuzwZ2brvnFMQQlQIqFjVhx+T6QtYy+Ox1e2ur/8s5oLV/IObmMZQApYgiTINvR8KX05ymaXm8iBjtNItALTSAPnZPe31SLWrstGAPKIw9BmAWw89kkHywQTizuaUFwvQMnYgj7Wmrtxryqi1cm5NGTPZkziFKpwo6JEA+uNA6VUJZF2G+QVXTb1U3NtQ/HiTuWuo8KQeguqi/IB3OyvMzvgWr8ZOKBQzkewBSY0m3URdPgjKQfCAWb6VR3MUwcFyZKUDN86eU669EV0HJtve3Hy4gwStBlkk3PCygBrHh3W4qDKH/2wRwkjS5+u~-1~-1~1796251129~AAQAAAAG%2f%2f%2f%2f%2f8cpObwQ9aRPawWVCCLq8ipkpl5XqG3FXcMouPkEG99pYV952ETGWK1ZIqqrnA6hUYMzIxOGs%2fRv0aR9cuZT6hoMGa4aJXFgEbtG~-1",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1827783531.022821,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_s",
+    "value": "YAAQhlHDF/2AuOOhAQAA5zGyOAaekNvpohSrFDT43JafqOKJxb8SGL99dSnJZLlzqG9bk2AdcEO6vawSo8yJFq/PEPM5jsmozb9IvJw+ngB2+UIQA9RuPBh0f5+PN+mPuZgIqczBZvyPMUlPGq1LPDJ8nOckEw2iQjmque0gOfc7HJ4HnclZXFw46x0FXSPHcg1p0ZMvm6z7Ja2FzplN9PfmsSLoMY1ZgrcF2+3Dj1mfwKBxvC0vkjooo2Is3kXDr6DJ4qLUOItnf5im1d2dyvzHBUIqimap1sRDS258SJHhldDCc+jdTVOX//sC3+LknIQ/dkxFIrnBQ7KVfYYffG36PJT1q+GQwqni74hn66/KMXQJDcXEL56bzcUwNFZ47vqQjN2xwGe7RElGZ819VrXaBeh5ao1aKeyr/HoWRN/0zUGAjneKG8DRev7SWPUPjpwdJ/uHmlfrefMZ4LdczMYev0CqAbaoUCEyeFfkedbMtmUBNb0Y2gd7575tJaqbcgQnqA9b2Qfc/W6H5auB/HMR3obht9g0OvzR+4iE0nZfTz3Y6LMYLCaThPm5SrBUArJeHsiYWZV+8usl10XcEkHOX2LJG7yak92dDrgyj69Nvz9spzl8goHx+ngqLnj2kryrpW4ju+y4SVAoXKmC1UvsyFglneXWRXNe+9Tovp/1d/CdzKZa7jk2NMRTAdhVspm2PL6gaVf3AiqLQgt3BqsUaUNs3sMcBalR1xlIkDja6G+4nE21gqs8+D892usOOhyPftSqJCbJadHj17Bo+qcrPcqnvuqkC7RmZJgFXMZpb6GuRTiDONZcR1TLpU7pBZ0Ko7E2swYkrm0uNOJvR6EyXXY1LgA+qi/rxhwav3S+i244PIZx0iKdVonHtTgarepwupr04+r7wWjCWq9QHiPO0IJf/77AUiFObWMHlpCv+6Rc11ZnLht2zFW0fdi34A6OIssDW+kyC7h5QF5qcSNNrcZjI63QnMIdFx0A5aLRu3+uM0Rf+3EwTYQQFot1rRMSOnVbARTelAnLcpWTwoqjStrupRcM2tTgxJIhG16JTHh24so=",
+    "domain": ".hm.com",
+    "path": "/",
+    "expires": 1798925931.973679,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

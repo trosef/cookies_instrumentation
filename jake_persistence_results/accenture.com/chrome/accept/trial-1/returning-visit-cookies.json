@@ -1,0 +1,530 @@
+[
+  {
+    "name": "demdex",
+    "value": "67819975689818186503452159129020496134",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811800083.97586,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kndctr_AAB73BC75245B44A0A490D4D_AdobeOrg_identity",
+    "value": "CiY2ODA3ODQ0MzUzMzI0MzA1MjQwMzQyNjI5NDc5MTE0MjQ2OTQ0NFISCKq86sWjNBABGAEqA1ZBNjAA8AGqvOrFozQ=",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830376083,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kndctr_AAB73BC75245B44A0A490D4D_AdobeOrg_consent",
+    "value": "general=in",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1811800083,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kndctr_AAB73BC75245B44A0A490D4D_AdobeOrg_cluster",
+    "value": "va6",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1796249931.008218,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AMCV_AAB73BC75245B44A0A490D4D%40AdobeOrg",
+    "value": "MCMID|68078443533243052403426294791142469444",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1829944128,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_dduserid",
+    "value": "ab1f17d-4cf4-73ea-511-317b7a3091be",
+    "domain": "www.accenture.com",
+    "path": "/",
+    "expires": 1827784083,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "s_ecid",
+    "value": "68078443533243052403426294791142469444",
+    "domain": "www.accenture.com",
+    "path": "/",
+    "expires": 1798926528,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TDID",
+    "value": "3c0c9388-9dfe-44e4-acd3-6c7596fdbbc8",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827784130.051333,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUk6wKnEUxSo2BNj03wACaqhWdnFN1C4PGxOLq_ah8Pb-auyJzT99-66PEo0_70",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830808084.960476,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|HMVwXexRQV3TermLDri0JB/irnpdX8wgcGCE1JoHZ+8jogBJSscpyR2zxNTF5jeSw3vOHvPKjU+M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLvdXcYkJ570Jgmik5pklX9QhXYNKEghsFb4NNX0BppNiJzKfHMkCruN5jPYX1GOk3NbOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784084.96252,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://accenture.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX6NQCR8-U-1OLR",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784084.962556,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX6NQCR8-U-1OLR",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784084.962609,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://accenture.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|HMVwXexRQV3TermLDri0JB/irnpdX8wgcGCE1JoHZ+8jogBJSscpyR2zxNTF5jeSw3vOHvPKjU+M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLvdXcYkJ570Jgmik5pklX9QhXYNKEghsFb4NNX0BppNiJzKfHMkCruN5jPYX1GOk3NbOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784084.962624,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "1PIAp0q9GRxNYEWeyDC0GWi7qsxvAWAofKcqrF_Gvq1QZ75DF_HBT4ll8DUYxyK8QHbutM0aR7qUa2hdDX_Gpzg5XICSBJc5_XJ_jX5DUPU.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1804024085.039818,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://accenture.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "8371875340899435051",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1804024085.039872,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "li_sugr",
+    "value": "e3b55c1a-2405-455f-b452-dc0bb4e4fc45",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1804024129.33671,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&9ed7f300-0b54-4c4d-8519-708027a9f95e\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1827784129.336746,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=TGST05:s=T:r=T:a=T:p=T:g=3618:u=1:x=1:i=1796248085:t=1796334485:v=2:sig=AQGGikFTzIeYNpcXj8ujDRPWt3i01MHq\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796334485.051396,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "8pcGDmVBCbxdi4EcH.jlWBtNevpdgpyxaef0ZuEGC4c-1796248085.0608056-1.0.1.1-HweNrrc8sHHzLMSh6GNu2prpUzLR6JVMPs1xwz3VOJ7rSZ1SH3SVpOioC7D4xGlqRtY5XKCnnvki0dyfinxM1_wQ4NW0x944hayJdV1I071pFASCIMIPy72IVSlVl_Bn",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796249885.051416,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://accenture.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_lfa",
+    "value": "LF1.1.7426f4f5bdb26dd0.1796248085074",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1827784129,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQKcP6L6CjzLxwAAAaI4uqLAnBxHWkIBv6c9pGeKsnRo_E2MVtLnSBiIp0l-3m7JcxQ4Aca2YgHb-A",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798840085.142608,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQL2zlBU1ab6cwAAAaI4uqLAs9aoW3ESZoq1pNRAIqdjwL_Tq3euq1mYSLjb5dYE8oS_BDIUkA1E2zPzB1-Z0Q",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798840085.142621,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&20261202214805975724bb-3978-49fc-899b-53ef62356cb7AQHGiqryHzVFGmzXR4iIzfJwHIrxV-8m\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1827784085.278047,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "0KXjuU4EhqfaAdVAT..BrEJIV...1.0.BrEJIV.AWfM4j3a5RCBkdb_MSkbi9sAwWw",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1804024085.343833,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ELOQUA",
+    "value": "GUID=F3CC2CB6B80E4E3DB16509D3BFB6CABB",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830462486.458024,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-02T21:48:20.215Z",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1827784100,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_cs_c",
+    "value": "0",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830412101,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_mk_aa",
+    "value": "0.255769318515759_1796248101697",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1796249901,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.642701621.1796248102",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830808128.924403,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "CMID",
+    "value": "axCSJtHM73wANxm3ASITHwAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827784102.086519,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "414",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1804024102.035744,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "414",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1804024102.086543,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "KRTBCOOKIE_377",
+    "value": "6810-3c0c9388-9dfe-44e4-acd3-6c7596fdbbc8&KRTB&22918-3c0c9388-9dfe-44e4-acd3-6c7596fdbbc8&KRTB&22926-3c0c9388-9dfe-44e4-acd3-6c7596fdbbc8&KRTB&23031-3c0c9388-9dfe-44e4-acd3-6c7596fdbbc8",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1804024102.043693,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796248102",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798840102.043728,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid",
+    "value": "7893c2c3-4ea4-419e-a236-7b2914739c39",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827784102.135877,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "1796248102",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827784102.086298,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1796248102",
+    "domain": ".bidswitch.net",
+    "path": "/",
+    "expires": 1827784102.136039,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.93291993.1796248117",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830808116.600297,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Wed+Dec+02+2026+15%3A48%3A48+GMT-0600+(Central+Standard+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=bafb0171-a3e2-4698-a23d-c441b060131d&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=1%3A1%2C2%3A1%2C3%3A1%2C4%3A1&fclco=&lastConsentTs=1796248100&intType=1&crTime=1796248100618&geolocation=US%3BAL&AwaitingReconsent=false",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1827784128,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga_M494JBCPJ3",
+    "value": "GS2.1.s1796248101$o1$g1$t1796248128$j33$l0$h0",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830808128.924028,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ReferringSourceCode",
+    "value": "acn_5",
+    "domain": "www.accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_gpv",
+    "value": "acn%3Apage%3Ahomepage",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1796249930,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_ips",
+    "value": "720",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_tp",
+    "value": "7312",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_ppv",
+    "value": "https%253A%252F%252Fwww.accenture.com%252Fen%2C10%2C10%2C10%2C720%2C10%2C1",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_dd_s",
+    "value": "aid=f2247746-223f-4fd6-932e-84a063e7fd36&rum=2&id=0095ee29-9744-4431-ba50-c876f3a4043a&created=1796248084133&expire=1796249028985",
+    "domain": "www.accenture.com",
+    "path": "/",
+    "expires": 1827784128,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_cs_cvars",
+    "value": "11!siteID!acn~2!pageName!acn%3Apage%3Ahomepage~3!country-language!us-en~4!templateName!atp%3Arad%20homepage~5!siteBranch!core~6!L2folder!no%20subfolder~7!L3folder!no%20tertiary%20folder~8!pageNameCL!acn%3Apage%3Ahomepage%7Cus-en~9!hasRelatedCapabilities!N~10!hasFAQ!N~11!hasDownloadFullReport!N~12!hasAbsorbCTA!Y~13!hasSubscribe!N~14!hasViewFullReport!N~15!hasReadFullReport!N~16!hasDownloadInfographic!N",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_id",
+    "value": "791713d4-4502-a774-8656-2900cc912118.1796248101.1.1796248129.1796248101.1590097347.1830412101649.1.x",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1830412101,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_s",
+    "value": "2.0.U.9.1796249929140",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": 1796249929,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "urlTrackingHistory",
+    "value": "https%3A%2F%2Fwww.accenture.com%2Fen",
+    "domain": "www.accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_plt",
+    "value": "1.58%2Chttps%3A%2F%2Fwww.accenture.com%2Fen",
+    "domain": ".accenture.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TDCPM",
+    "value": "CAESFQoGZ29vZ2xlEgsI9Lb8pf-x6D8QBRIWCgdydWJpY29uEgsIgIySpP-x6D8QBRIXCghhcHBuZXh1cxILCLS646b_seg_EAUSFQoGY2FzYWxlEgsI_tWJx4Cy6D8QBRIYCgliaWRzd2l0Y2gSCwi2gorHgLLoPxAFEhcKCHB1Ym1hdGljEgsIuraKx4Cy6D8QBRgFKAYyCwiM-NuAmbLoPxAFWgdvcnVtdmplYAF6CQoFdGllcjEQAQ..",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827784130.051389,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

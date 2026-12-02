@@ -1,0 +1,74 @@
+[
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Wed+Dec+02+2026+15%3A54%3A04+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=eedf488d-dedb-4947-b8c2-eec00ee0fcde&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=https%3A%2F%2Fkpmg.com%2Fxx%2Fen.html&groups=C0001%3A1%2CC0003%3A0%2CC0002%3A0%2CC0004%3A0",
+    "domain": ".kpmg.com",
+    "path": "/xx",
+    "expires": 1827784444,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gig_canary",
+    "value": "latest",
+    "domain": "cdns.gigya.com",
+    "path": "/",
+    "expires": 1796249043.641425,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "affinity",
+    "value": "\"1f3904ec3283bc4a\"",
+    "domain": "kpmg.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gmid",
+    "value": "gmid.ver4.AtLtzQf_gw.rSuINyKHopDr4E9xrOn_oxgrLeQfXTnk7F5frqeoz2BdMCZ6Km7JxWDF5RxRgwXw.lHue5Gd6LeTw3TqPT9QAIKCm17JIq_qDHIh2VjrP4QIcXMeBY67jLFboElGKp2-qJJZCQM17NzPilS_kCbSu-w.sc3",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827784445.633595,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ucid",
+    "value": "ynSixLeBtS3SzBGXxhtuMA",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827784445.633658,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "hasGmid",
+    "value": "ver4",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1811973245.633688,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+    "value": "login_ver4",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1827784444,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

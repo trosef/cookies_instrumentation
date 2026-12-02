@@ -1,0 +1,57 @@
+{
+  "website": "https://stackoverflow.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-02T21:35:28.223Z",
+  "endTime": "2026-12-02T21:37:23.793Z",
+  "requestCount": 1206,
+  "cookieCount": 245,
+  "beforeConsent": 183,
+  "afterConsent": 253,
+  "returningVisit": 245,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 8,
+    "retained": 245,
+    "addedCookies": [],
+    "removedCookies": [
+      "ruds",
+      "st_usi",
+      "DSP2F_142",
+      "SSPR_140",
+      "DSP2F_140",
+      "SSPZ",
+      "SSPZ",
+      "DSP2F_52"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-02T21:35:39.619Z",
+      "cookieCount": 183,
+      "requestCountSoFar": 657
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-02T21:36:58.235Z",
+      "cookieCount": 253,
+      "requestCountSoFar": 1134
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-02T21:37:09.353Z",
+      "cookieCount": 245,
+      "requestCountSoFar": 1206
+    }
+  ],
+  "errors": []
+}

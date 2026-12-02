@@ -1,0 +1,52 @@
+{
+  "website": "https://www.hm.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-02T21:38:47.130Z",
+  "endTime": "2026-12-02T21:40:04.000Z",
+  "requestCount": 174,
+  "cookieCount": 25,
+  "beforeConsent": 28,
+  "afterConsent": 28,
+  "returningVisit": 25,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 3,
+    "retained": 25,
+    "addedCookies": [],
+    "removedCookies": [
+      "INGRESSCOOKIE",
+      "JSESSIONID",
+      "userCookie"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-02T21:38:59.532Z",
+      "cookieCount": 28,
+      "requestCountSoFar": 154
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-02T21:39:49.111Z",
+      "cookieCount": 28,
+      "requestCountSoFar": 168
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-02T21:40:00.704Z",
+      "cookieCount": 25,
+      "requestCountSoFar": 174
+    }
+  ],
+  "errors": []
+}

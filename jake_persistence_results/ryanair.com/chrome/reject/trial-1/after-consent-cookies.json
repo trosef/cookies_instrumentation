@@ -1,0 +1,92 @@
+[
+  {
+    "name": "fr-correlation-id",
+    "value": "dbf85449-6779-4943-9b6b-1cc5b4ee5ac6",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "rid",
+    "value": "55d09d92-c159-457d-ab8b-442ec2fd24ee",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": 1827705600.342896,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "xid",
+    "value": "81c263c3-96f6-436c-9263-4244e35e3b15",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": 1796774400.343098,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mkt",
+    "value": "/us/en/",
+    "domain": ".ryanair.com",
+    "path": "/",
+    "expires": 1827783713,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "STORAGE_PREFERENCES",
+    "value": "{\"STRICTLY_NECESSARY\":true,\"PERFORMANCE\":false,\"FUNCTIONAL\":false,\"TARGETING\":false,\"SOCIAL_MEDIA\":false,\"PIXEL\":false,\"__VERSION\":5}",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": 1811968893.985979,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "RY_COOKIE_CONSENT",
+    "value": "true",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": 1811968893.986122,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "rid.sig",
+    "value": "jyna6R42wntYgoTpqvxHMK7H+KyM6xLed+9I3KsvYZaVt7P36AL6zp9dGFPu5uVxaIiFpNXrszr+LfNCdY3IT+0ytrNN7buomNJI0Wj7cM1uAEu4cL/C71HfOdZxexmLQk8n5bDITjXUUfe4KMct2XxSwQRrrbLaLjisKGvZgc5hvNW3RcUXQ+ZzbanCF/JvTkXKQP440/mjHdkMIHFfoUQy+O20rzp3br01urT2QZT+IAdKGwfu4gF6ZdYDSJ1KpSPTFiXXsIerw8bNnY0dq7zk7eEBcqypYCgINUv4YSzMxyOSTKXbyi+ZdqUTAQon7/E9saOj+sSSpo/j4uSgDhLLnJt+F0Mu9hzic+PF615gcKGK8DBdGqFCRQeOfMq8PpkxQLhAQdBdniea2GwphcCWaK+iej8i8/wT7q7BJXQWNP7c5GWXu47b22BZMA3QhfyQtqd9Xcjd7MabVdAWwJttQ4/xgXFYYV4Vo23Hq+nuza2/dP3/4WtigM8F4IUE9r9rmUCF/mcV2j3W2+wX8YCQioNX1nIJV3WZiDn9gIeaAF72ivtYKstaJ3Fwt5Cjt18NEVmcgMi9q8olGr160FDsN4aPyjbSvOw6Y0z5HjQ4Lu6BGOnJMEfnUH/sXpQqGwcSjS7oODHHTL3f4MFBYxqrkiWmJx71FPT2qkitt60o5atIpu9EjWT1rI++3hIH+kIvLsSQMMuOWkQg3jpPzHruprmkG3Jct49fPSGtaH5n9ZRnF4Nn/G8qZ4I9yqMuUDUAhTw0+/Z9nDbA/djBKws4kh4N+U8UqgWkEzUp8lNVNuOJDEJLsVt50OIya9dHUdVizxS+h+ZR7PQumxUTt7tVT9EQ2qSv07jHUBpbedsmJswoclXX1hyz/q9qth70",
+    "domain": ".www.ryanair.com",
+    "path": "/",
+    "expires": 1827705600.342994,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "agso",
+    "value": "AekDjaQBACIACRW9UN9IE3O9ZxGVF0U.",
+    "domain": ".ryanair.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "agse",
+    "value": "AVtBrm0BACIACRW9UN9IE3O9ZwNplaI.",
+    "domain": ".ryanair.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

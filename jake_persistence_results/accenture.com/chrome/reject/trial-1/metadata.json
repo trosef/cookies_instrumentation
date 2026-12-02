@@ -1,0 +1,50 @@
+{
+  "website": "https://www.accenture.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-02T21:46:30.692Z",
+  "endTime": "2026-12-02T21:48:02.037Z",
+  "requestCount": 363,
+  "cookieCount": 52,
+  "beforeConsent": 30,
+  "afterConsent": 53,
+  "returningVisit": 52,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 1,
+    "retained": 52,
+    "addedCookies": [],
+    "removedCookies": [
+      "eVar46"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-02T21:46:41.751Z",
+      "cookieCount": 30,
+      "requestCountSoFar": 121
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-02T21:47:45.918Z",
+      "cookieCount": 53,
+      "requestCountSoFar": 239
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-02T21:47:57.119Z",
+      "cookieCount": 52,
+      "requestCountSoFar": 363
+    }
+  ],
+  "errors": []
+}

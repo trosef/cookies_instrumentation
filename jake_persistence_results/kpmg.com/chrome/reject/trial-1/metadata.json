@@ -1,0 +1,48 @@
+{
+  "website": "https://www.kpmg.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "1",
+  "startTime": "2026-12-02T21:43:46.915Z",
+  "endTime": "2026-12-02T21:45:34.301Z",
+  "requestCount": 154,
+  "cookieCount": 8,
+  "beforeConsent": 7,
+  "afterConsent": 8,
+  "returningVisit": 8,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 0,
+    "retained": 8,
+    "addedCookies": [],
+    "removedCookies": []
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-02T21:43:58.840Z",
+      "cookieCount": 7,
+      "requestCountSoFar": 76
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-02T21:45:10.184Z",
+      "cookieCount": 8,
+      "requestCountSoFar": 79
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-02T21:45:21.241Z",
+      "cookieCount": 8,
+      "requestCountSoFar": 153
+    }
+  ],
+  "errors": []
+}

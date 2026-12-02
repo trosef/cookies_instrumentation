@@ -1,0 +1,382 @@
+[
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-02T21:54:16.408Z",
+    "domain": ".kpmg.com",
+    "path": "/xx",
+    "expires": 1827784456,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Wed+Dec+02+2026+15%3A54%3A17+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=eedf488d-dedb-4947-b8c2-eec00ee0fcde&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0003%3A1%2CC0002%3A1%2CC0004%3A1&fclco=&lastConsentTs=1796248456&intType=1&crTime=1796248457204",
+    "domain": ".kpmg.com",
+    "path": "/xx",
+    "expires": 1827784457,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ECIDNODE",
+    "value": "71591186792810601870361972945740886416",
+    "domain": "kpmg.com",
+    "path": "/xx",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gig_canary",
+    "value": "latest",
+    "domain": "cdns.gigya.com",
+    "path": "/",
+    "expires": 1796249043.641425,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "affinity",
+    "value": "\"1f3904ec3283bc4a\"",
+    "domain": "kpmg.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gmid",
+    "value": "gmid.ver4.AtLtzQf_gw.rSuINyKHopDr4E9xrOn_oxgrLeQfXTnk7F5frqeoz2BdMCZ6Km7JxWDF5RxRgwXw.lHue5Gd6LeTw3TqPT9QAIKCm17JIq_qDHIh2VjrP4QIcXMeBY67jLFboElGKp2-qJJZCQM17NzPilS_kCbSu-w.sc3",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827784445.633595,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ucid",
+    "value": "ynSixLeBtS3SzBGXxhtuMA",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1827784445.633658,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "hasGmid",
+    "value": "ver4",
+    "domain": ".login.kpmg.com",
+    "path": "/",
+    "expires": 1811973245.633688,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "gig_bootstrap_4_azL3BNfXLB_XWsTbbzd9Vw",
+    "value": "login_ver4",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1827784444,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "demdex",
+    "value": "71563653055771762660364568024144790529",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811800457.094143,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kndctr_00B621ED542E84FD0A4C98A1_AdobeOrg_cluster",
+    "value": "va6",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1796250257.619655,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "kndctr_00B621ED542E84FD0A4C98A1_AdobeOrg_identity",
+    "value": "CiY3MTU5MTE4Njc5MjgxMDYwMTg3MDM2MTk3Mjk0NTc0MDg4NjQxNlISCJmfgcajNBABGAEqA1ZBNjAA8AGZn4HGozQ=",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1830376457,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AMCV_00B621ED542E84FD0A4C98A1%40AdobeOrg",
+    "value": "MCMID|71591186792810601870361972945740886416",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1829944457,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_mkto_trk",
+    "value": "id:658-GGA-005&token:_mch-kpmg.com-390f17ee2c7fc6604787608237af5925",
+    "domain": ".kpmg.com",
+    "path": "/",
+    "expires": 1830808457.905149,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tuuid",
+    "value": "ebfed13a-fb0b-4d98-a536-d7b4e6c313c7",
+    "domain": ".company-target.com",
+    "path": "/",
+    "expires": 1830462857.958006,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tuuid_lu",
+    "value": "1796248457|ix:0|mctv:0|pm:0|rp:0",
+    "domain": ".company-target.com",
+    "path": "/",
+    "expires": 1830462857.958047,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rlas3",
+    "value": "RJjFM2pJ7X0KKsdNpbY+gzS62Gsa34FW5A8QfrT72v0=",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1827784458.015055,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "pxrc",
+    "value": "CIqnwtgGEgUI6AcQABIGCMrdKhAA",
+    "domain": ".rlcdn.com",
+    "path": "/",
+    "expires": 1801432458.015108,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "li_sugr",
+    "value": "f63dbfb6-5972-4eaf-9816-e74da4f2ba7b",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1804024458.460771,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&6df6f41d-18aa-4dc7-8d5c-41d91d26e269\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1827784458.460921,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=OGST05:s=O:r=O:a=O:p=O:g=3694:u=1:x=1:i=1796248458:t=1796334858:v=2:sig=AQFfuVMbV5nZhB02C-sBK2RA_pCvmHYD\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796334858.047327,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "HUI2c3A_7g5fuhJoq1FI2wzIjHb9GJiwuKoKv4ni11g-1796248458.0133824-1.0.1.1-zF97Ln4INOWr.e35koHjorfTTM.Fp9q3QfDxJEDmFXpJc3.sHy1Z9kvX8ZT9nNOrogVOQh8N08YsTIscMNgGJx0vsa0eG9JzjCwi.Ez0yA2bWaoobqNLC68bdmL4TVr.",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1796250258.047365,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "CMID",
+    "value": "axCTitHM7zMAPJc3AVv6ewAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827784458.142695,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "100",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1804024458.096798,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "100",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1804024458.142758,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|8acgBkTB43KefcBsl2miwkbIxl6QVn7UF6rxP3cEGxlyg3/Kg9m+Mw/o/SaD7Y3n+bzdQPo9zqYwHTRO1/p4iA59h2Rwxmgjlp8cC0c/MLZDCSCRGmh07TFlxykryLcV0ikQcLU5E4q4IyRn/sSuY45NnD4uylL/OIeKk4RkH1+WvEnWSmTsitzpQ7vzkXQ/",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784458.120853,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX6NYCOS-17-8ROQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784458.120915,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX6NYCOS-17-8ROQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784458.120937,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|8acgBkTB43KefcBsl2miwkbIxl6QVn7UF6rxP3cEGxlyg3/Kg9m+Mw/o/SaD7Y3n+bzdQPo9zqYwHTRO1/p4iA59h2Rwxmgjlp8cC0c/MLZDCSCRGmh07TFlxykryLcV0ikQcLU5E4q4IyRn/sSuY45NnD4uylL/OIeKk4RkH1+WvEnWSmTsitzpQ7vzkXQ/",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827784458.12096,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1804024458.120982,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://kpmg.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "KRTBCOOKIE_1571",
+    "value": "24048-ebfed13a-fb0b-4d98-a536-d7b4e6c313c7&KRTB&24062-ebfed13a-fb0b-4d98-a536-d7b4e6c313c7&KRTB&24063-ebfed13a-fb0b-4d98-a536-d7b4e6c313c7&KRTB&24070-ebfed13a-fb0b-4d98-a536-d7b4e6c313c7",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798840458.125519,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796248458",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798840458.125588,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tvid",
+    "value": "eb849f9468ef43078a07aaa00e3c3ab5",
+    "domain": ".tremorhub.com",
+    "path": "/",
+    "expires": 1827805358.13005,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tv_UIDM",
+    "value": "ebfed13a-fb0b-4d98-a536-d7b4e6c313c7",
+    "domain": ".tremorhub.com",
+    "path": "/",
+    "expires": 1830808458.130117,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQINTlZUI-B-DgAAAaI4wFPRNpsMrQsZZ200Uah0vM61nd9HF-660X_ubQS3KqMhxIGJIyHojJR_9w",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798840458.171864,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQIx36834Eeo7QAAAaI4wFPRrM2T2MbiqJbxXRT-FeI7diz-XZCgUKM-o9WN0_b1UnUEVY9m2rrk87Djund1BQ",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1798840458.171912,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&20261202215418ab97f968-ca19-4983-869c-64f7bd2e42a0AQEH-BXDQ9_X2CxGAZ95GximIfPV-5Rc\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1827784458.341564,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

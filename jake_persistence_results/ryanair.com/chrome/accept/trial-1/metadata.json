@@ -1,0 +1,51 @@
+{
+  "website": "https://www.ryanair.com",
+  "browser": "Chrome",
+  "condition": "accept",
+  "trial": "1",
+  "startTime": "2026-12-02T21:42:25.419Z",
+  "endTime": "2026-12-02T21:43:46.442Z",
+  "requestCount": 350,
+  "cookieCount": 11,
+  "beforeConsent": 6,
+  "afterConsent": 13,
+  "returningVisit": 11,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 2,
+    "retained": 11,
+    "addedCookies": [],
+    "removedCookies": [
+      "agso",
+      "agse"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-02T21:42:36.398Z",
+      "cookieCount": 6,
+      "requestCountSoFar": 91
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-02T21:43:17.451Z",
+      "cookieCount": 13,
+      "requestCountSoFar": 207
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-02T21:43:28.544Z",
+      "cookieCount": 11,
+      "requestCountSoFar": 350
+    }
+  ],
+  "errors": []
+}
