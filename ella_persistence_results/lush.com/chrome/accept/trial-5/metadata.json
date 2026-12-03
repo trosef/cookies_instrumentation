@@ -1,0 +1,53 @@
+{
+  "website": "https://www.lush.com/us/en_us",
+  "browser": "Chrome",
+  "condition": "accept",
+  "trial": "5",
+  "startTime": "2026-12-01T02:03:01.777Z",
+  "endTime": "2026-12-01T02:04:05.334Z",
+  "requestCount": 265,
+  "cookieCount": 33,
+  "beforeConsent": 7,
+  "afterConsent": 32,
+  "returningVisit": 33,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 2,
+    "removed": 1,
+    "retained": 31,
+    "addedCookies": [
+      "cf_clearance",
+      "cf_chl_rc_ni"
+    ],
+    "removedCookies": [
+      "SM"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:03:12.959Z",
+      "cookieCount": 7,
+      "requestCountSoFar": 139
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:03:49.819Z",
+      "cookieCount": 32,
+      "requestCountSoFar": 205
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:04:00.626Z",
+      "cookieCount": 33,
+      "requestCountSoFar": 251
+    }
+  ],
+  "errors": []
+}

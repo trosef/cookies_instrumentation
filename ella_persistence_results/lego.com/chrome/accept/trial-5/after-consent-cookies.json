@@ -1,0 +1,594 @@
+[
+  {
+    "name": "original_country",
+    "value": "US",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "locale",
+    "value": "en-US",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1803866236.068235,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "country",
+    "value": "US",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1803866236.068558,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cfuvid",
+    "value": "n0pd_diVRhPzIgVg2RN8_U7wXRwIGlubWSvoFg4__QA-1796090236.0034857-1.0.1.1-z6puurdquU3oEOQUrcDwEP6JM5en_p3zM8IzgK6Zzac",
+    "domain": ".www.lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fff_id",
+    "value": "779ee772-d294-4606-b9e3-020fd51511b9",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "session_cookie_id",
+    "value": "k2rNF1aVNXZRn9Ac69yO8",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "USER_GUID",
+    "value": "f6524dd0-4ba0-4ea0-9050-bc031d002ed7",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_sp_ses.efcf",
+    "value": "*",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1796092059,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gqauth",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7InB1YiI6e30sInB2dCI6ImZMYVhpQUxZRWhNN3pJQXF4QW42T1ByT0h2ZTh5VW02U0EzcVFGSHJnSThvNnJVK0RHNG9WU3hrUmh0OWJGSXFOcm5VYjR6MmFtczdTOUo4ZHB0Nk54WFdpRzhtVnFDSXd5UmRKNCtvdHpweURyY1BTczNVNk50d1lGWGNrd0hJRktRL1I2OVM3cXppVk0waUlqNVJHYXFKTU0zUWkzdWVnWUt1cHpUcnV5YVA4K1hMK3hRTmc0VVBjTm9HL0UvZEc3N2V6RWU0Vy9VVXZ2Mk9FNVRJc1RiK0RvQm9HZmM3SEpqSGJHR2MzTGEwdXBycHFvaUlhNVlmTE1JTEdWSVBqMGN5RVNQVzJWdjRlTlhlbTExMW92MktuYWdBaHVMVnM0RFJRbEZ0US83allXeFQ3ODJEbWFBMStXblZQVXlyajd5am94QitobS82ZXNRbXlzbVlHNkw4Ri9sa0FuL1k0QVRxREpzT093emhBajlKTG1UWnNhQ2twRG8rZnVsclhRQUw4d1dQbzlTTHdqZm1xR0VPTzhXZlRFVTZRYUk3MUNMR29nL3AwQUpkTWhDUEpxY0I4V2tYYWM4WlM3ZDM0RjBaU2twZFoxTFArN1N4SzBFUkpxcWl0bnRMck9qdzdNazBuY0VEKzRGcDNpcjQvSzZ2WUxaRmhIMGVKTWRmbkYwUHRVQkpOTnVsOFgyRlNYOWhjc1A0d00wekYreFpzaDltZ2w0NmJobVFhekhyWThxV09iTVdjejdrQTU0Zi5oVURIOWtSTlhyZW5KaCs2YmVwYVZnPT0ifSwiaWF0IjoxNzk2MDkwMjM2LCJleHAiOjE3OTYxMDEwMzV9.wbTrONMXS0vE1HnTLV1NaA1qgzF0b8PLlYDCOfE5V18",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": 1827626236.843,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "AGE_GATE",
+    "value": "grown_up",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626239,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "l5_sp",
+    "value": "85847279-c91b-46c0-8e31-58163896696b",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1830304659.910419,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "LEGO_OPT_OUT_SETTINGS",
+    "value": "%7B%22preferences%22%3A%5B%7B%22key%22%3A%22doNotAdvertiseBasedOnMyPersonalData%22%2C%22value%22%3Afalse%7D%5D%7D",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626249.598,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "LEGO_COOKIE_SETTINGS",
+    "value": "%7B%22preferences%22%3A%5B%7B%22key%22%3A%22analytics%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22legomarketing%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22necessary%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22thirdparty%22%2C%22value%22%3Atrue%7D%5D%7D",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626249.599,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cross_session_cookie_id",
+    "value": "b4_IktNWS94WXBj9p_eAJ",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": 1798682250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uec_session",
+    "value": "204eddc5-bd9a-4ff9-828d-6d2fa5de3869",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uec_cross_session",
+    "value": "3c678b83-eff3-497b-8343-f7c8d2b01cab",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1803866249,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1796090249612.3909342946",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1803866249,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "search_session",
+    "value": "%7B%22timestamp%22%3A1796090249641%2C%22data%22%3A%7B%22id%22%3A1%7D%7D",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_spc_ses.efcf",
+    "value": "*",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1796092059,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_pv_pn",
+    "value": "lego-shop",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1796176649,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lux_uid",
+    "value": "179609024976917081",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": 1796092049.770848,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "demdex",
+    "value": "08898518817405299408098764144335309082",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811642250.202716,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.102719266.1796090250",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1803866250,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AMCVS_FCD5E69B53FDC29C0A4C98A7%40AdobeOrg",
+    "value": "1",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_cc",
+    "value": "true",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "everest_g_v2",
+    "value": "g_surferid~aw4pigAAAEAJOgmh",
+    "domain": ".everesttech.net",
+    "path": "/",
+    "expires": 1827626250.119434,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "RKlqxyNMSDyS6zGsyZgzEvDOXZeZf3dS6GyYIDJC7JQ-1796090249.6607885-1.0.1.1-5peWkIO4.JwnO3ggj_l_TErYSIY3qj25dulhNVycItNcyHhYQNmpvO1p2adeQ3EyfxcqAZMIzKPkzj.IwYLNahrBjfP_heY0ojd_O.AL8r_a0pMc_wNeONN4JZYupzjc",
+    "domain": ".www.lego.com",
+    "path": "/",
+    "expires": 1796092050.121964,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "dpm",
+    "value": "08898518817405299408098764144335309082",
+    "domain": ".dpm.demdex.net",
+    "path": "/",
+    "expires": 1811642250.202783,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AMCV_FCD5E69B53FDC29C0A4C98A7%40AdobeOrg",
+    "value": "179643557%7CMCIDTS%7C20789%7CMCMID%7C08883259845775452768101416353709415474%7CMCAAMLH-1796695049%7C7%7CMCAAMB-1796695049%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1796097449s%7CNONE%7CMCSYNCSOP%7C411-20796%7CvVersion%7C5.5.0",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1830650250.205601,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796695051.310819,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "2ACF2CFF008F68E415DB34DD01D4690D",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829786251.310798,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "QuantumMetricSessionID",
+    "value": "dfffd6cc0ebd44acb8f5bc632a8453a2",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1796092050,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "QuantumMetricUserID",
+    "value": "cdedc6ad31e3f3be3f10ce08d400e97a",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1827626250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ct_c_app_02898",
+    "value": "fc326a5d-8ff4-4ad6-91cc-43a69202bc91",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1830304659.908671,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|YFREu3PNT20JZilSqNR9XTqVZ+pkTQgyrIFqvMpIzZzwZT71y0sa8bd5XujjYecZKj38c2pprSswHTRO1/p4iM1d+xr7gW6vRTjahTvbHTEYdS84f7ZejbWnrA/7G6FEFBQROaizk/mtAOTmjEas6/WQzJBJR0DUpRuCy0WrP/0=",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626250.460955,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX41RETM-1E-DBPQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626250.460974,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX41RETM-1E-DBPQ",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626250.460983,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|YFREu3PNT20JZilSqNR9XTqVZ+pkTQgyrIFqvMpIzZzwZT71y0sa8bd5XujjYecZKj38c2pprSswHTRO1/p4iM1d+xr7gW6vRTjahTvbHTEYdS84f7ZejbWnrA/7G6FEFBQROaizk/mtAOTmjEas6/WQzJBJR0DUpRuCy0WrP/0=",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626250.460991,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1803866250.461001,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUn0-ZpLvkqqp3ALD2aOSOGqVK-sc88fufgMtvqPPo7VZW971CeYZN4vXV9pOmc",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830650250.524308,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cfwaitingroom",
+    "value": "Chg4SXJFUVlQUDlJVUxudXVaVHpnWHB3PT0SgAJJdVF4K1ZHcWF0RG5SS3hkKzliWFo4aDdjZWY4RG1KVWRpSitzTmpDUXA3SnZXc0sxVDBZRDdIWnF0TSsyZitlSkdvMmh3eVJRckZVWU9vZmVVRGRtOGYxMVhUN0JZdnJsK2RjNWZyNTh4eFBKell3VXphK3RsaGRQL3RlZmtyczl5a2ZBZUt5OUtWSXhoMkhRL2kra0JrVjRaMHRLbzhndlJNQTVqZmxISEVwRnI0YXFJL3IwZlB6RnA4bTdFRHp0MjJ1TEZiaFV0Q2dVQXR0VFY1NThwdmwyUjZuakEwSFZ2a0czaEdORkkyZnh2MzNWTWgvMk45WWVqWG5icGhJ",
+    "domain": ".www.lego.com",
+    "path": "/",
+    "expires": 1796090549.647055,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "CMID",
+    "value": "aw4pitHM5o8AIiEqAwQlBgAA",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1827626250.717326,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPS",
+    "value": "6112",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803866250.650038,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CMPRO",
+    "value": "6112",
+    "domain": ".casalemedia.com",
+    "path": "/",
+    "expires": 1803866250.717367,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ipe.10298.pageViewedCount",
+    "value": "1",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ipe_10298_fov",
+    "value": "{\"numberOfVisits\":1,\"sessionId\":\"\",\"expiry\":\"2027-03-01T01:57:30.676Z\",\"lastVisit\":\"2026-12-01T01:57:30.676Z\"}",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": 1803866250,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ipe_10298_fov",
+    "value": "{\"numberOfVisits\":1,\"sessionId\":\"\",\"expiry\":\"2027-03-01T01:57:30.676Z\",\"lastVisit\":\"2026-12-01T01:57:30.676Z\"}",
+    "domain": ".npssurveyinvite.services.lego.com",
+    "path": "/",
+    "expires": 1803866250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "iperceptions.com",
+    "value": "[{\"id\":\"eabaab3f-1019-419e-8fe2-aa24decf6449\",\"history\":[],\"visitors\":[{\"id\":\"6114860082\",\"time\":\"2026-12-01T01:57:30.510Z\",\"host\":\"www.lego.com\"}]}]",
+    "domain": "www.lego.com",
+    "path": "/",
+    "expires": 1803866250,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "iperceptions.com",
+    "value": "[{\"id\":\"eabaab3f-1019-419e-8fe2-aa24decf6449\",\"history\":[],\"visitors\":[{\"id\":\"6114860082\",\"time\":\"2026-12-01T01:57:30.510Z\",\"host\":\"www.lego.com\"}]}]",
+    "domain": ".npssurveyinvite.services.lego.com",
+    "path": "/",
+    "expires": 1803866250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "r71LAGcfPhncRIq39Q9yusGRw2T_yZuVHpsBNG7qGE1OjjvsyhqYSF33595TEWADrPnZU7Wc4HsZSlTE2SIZSV0LxTItXlPnnY3Ge7rcMtE.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866250.806172,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lego.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "6803620962091749647",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866250.806254,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "i",
+    "value": "6987a4e8-b41e-4a16-ad46-4c47700897a0|1796090250",
+    "domain": ".openx.net",
+    "path": "/",
+    "expires": 1827626250.779835,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "anj",
+    "value": "dTM7k!M4.FErk#WF']wIg2C$KkzJU:!]tbPl1MwL(!R7qUY$$o<S9y#YWJXgYV0MZHQGJ1o[0?7/X%W#.wL5oa9/sZwfzrVKwBHgR#iPm(lOfM!x'>v*^jzo",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866250.806232,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "KRTBCOOKIE_218",
+    "value": "22978-aw4pigAAAEAJOgmh&KRTB&23194-aw4pigAAAEAJOgmh&KRTB&23209-aw4pigAAAEAJOgmh&KRTB&23244-aw4pigAAAEAJOgmh",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1803866250.857676,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PugT",
+    "value": "1796090250",
+    "domain": ".pubmatic.com",
+    "path": "/",
+    "expires": 1798682250.857818,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dextp",
+    "value": "144230-1-1796090250176|144231-1-1796090250278|144232-1-1796090250380|144233-1-1796090250482|144234-1-1796090250583|144235-1-1796090250685|144236-1-1796090250787|144237-1-1796090250890",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811642250,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sp_id.efcf",
+    "value": "5eb486b4-9fbe-4c40-af8c-cb198fd9ea58.1796090237.1.1796090260..fd8806d7-7ee4-44f4-8674-8621123e8404..9840bda2-48f3-44c6-93ca-efbb1d5b51c0.1796090239778.4",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1830650259.709455,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_spc_id.efcf",
+    "value": "5b7b72f1-72e6-45f6-886d-8527519f03b3.1796090250.1.1796090260..a9231397-843c-494c-830d-ee11859954cb..4bcd350a-717f-47ce-a1fb-b820ab30d465.1796090249605.3",
+    "domain": ".lego.com",
+    "path": "/",
+    "expires": 1830650259.71181,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

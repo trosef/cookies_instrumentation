@@ -1,0 +1,48 @@
+{
+  "website": "https://www.ikea.com/us/en/",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "5",
+  "startTime": "2026-12-01T02:01:25.427Z",
+  "endTime": "2026-12-01T02:02:33.786Z",
+  "requestCount": 802,
+  "cookieCount": 9,
+  "beforeConsent": 8,
+  "afterConsent": 9,
+  "returningVisit": 9,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 0,
+    "retained": 9,
+    "addedCookies": [],
+    "removedCookies": []
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:01:37.118Z",
+      "cookieCount": 8,
+      "requestCountSoFar": 405
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:02:13.199Z",
+      "cookieCount": 9,
+      "requestCountSoFar": 410
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:02:25.139Z",
+      "cookieCount": 9,
+      "requestCountSoFar": 802
+    }
+  ],
+  "errors": []
+}

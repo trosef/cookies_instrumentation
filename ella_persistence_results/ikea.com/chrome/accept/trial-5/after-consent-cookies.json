@@ -1,0 +1,562 @@
+[
+  {
+    "name": "guest",
+    "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImVxSFFLR3duR3hfV3dJZkx0RGpaeDA5MTUzS2xSam5fVE1nVUlMYlJ5RncifQ.eyJpc3MiOiJodHRwczovL2FwaS5pbmdrYS5pa2VhLmNvbS9ndWVzdCIsInN1YiI6ImI2N2NhYWQ4LTFhMDgtNDZjMS04ZDZkLWM3NzNhZDRlOWY4MyIsInJldGFpbFVuaXQiOiJ1cyIsImlhdCI6MTc5NjA5MDQyNSwiZXhwIjoxNzk4NjgyNDI1fQ.OKWJ3rQG3_rqZDW5deD3WG_YPgNku5ZUi6D5ywpcq9Ib7ZnRKVvwp1ec4_biENmCD1Qfwnbb6uxC0JNwo-vJVVK_2-LSYlYEPrJLAVrMdAYkvso1wVa48YSkARCvm4HgeN_iAsfVaZ8P-6GwwTZNt3aNQx1Vfm47bQ5Z5fEQqSY",
+    "domain": ".ikea.com",
+    "path": "/us/",
+    "expires": 1798680625,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "nav_state",
+    "value": "%7B%22pc%22%3A%7B%22postalCode%22%3A%2236849%22%2C%22city%22%3A%22Auburn%22%2C%22state%22%3A%22AL%22%2C%22source%22%3A%22NAV%22%2C%22method%22%3A%22geolocation%22%7D%2C%22store%22%3A%7B%22id%22%3A%22257%22%2C%22name%22%3A%22Atlanta%2C%20GA%22%7D%7D",
+    "domain": ".ikea.com",
+    "path": "/us/",
+    "expires": 1827626448.301535,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-01T02:00:38.002Z",
+    "domain": ".ikea.com",
+    "path": "/us",
+    "expires": 1827626438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Mon+Nov+30+2026+20%3A00%3A38+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=1aaabfa4-68b6-4f9c-9bc7-44e8d9c69fe5&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=1%3A1%2C2%3A1%2C3%3A1%2C4%3A1&fclco=&lastConsentTs=1796090438&intType=1&crTime=1796090438596",
+    "domain": ".ikea.com",
+    "path": "/us",
+    "expires": 1827626438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ikexp_id",
+    "value": "7d080338-a1ae-4334-8c86-68daed02c5e8",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1827626423.98368,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ikea_geo",
+    "value": "US",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "9beMortDgt_DK2_HEUmwjF8RPLhWCDgRiY080vEO10o-1796090423.9013653-1.0.1.1-aZn506xfv8mJT1jvpvxrhiGBiSM9Lj519E1Gz_kLlVzMqRQ70fIxefiQ5XM1oqBzMlF4ZYnKn.ZpzlsoD8X6xUwfXjBwy9hks3xI_ormFHLxmekhojc0CZBVVb8K17p6",
+    "domain": ".www.ikea.com",
+    "path": "/",
+    "expires": 1796092223.984185,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "__cf_bm",
+    "value": "1jWHj5k.vsbRSDZkwzpsmdiXl2jQVV8g.HsluWqIuog-1796090424.8842306-1.0.1.1-2bZdmA1ROkEEUk3jpcMVX9rdOrXa7tV5IjK4yvRNJnGkwJsk3bj0lwBLpeYHISuun.b_IFuIFYN_j3jMNlHIPnrDqVGxjjD0NkBvde_IgEo8dynitLqBmFd0fxNp2K1c",
+    "domain": ".accounts.ikea.com",
+    "path": "/",
+    "expires": 1796092224.944007,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "IRMW_CART_COUNT_US",
+    "value": "0",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1798682426,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ikea_cookieconsent_us",
+    "value": "%7B%221%22%3Atrue%2C%222%22%3Atrue%2C%223%22%3Atrue%2C%224%22%3Atrue%7D",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1827626438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_cs_mk_ga",
+    "value": "0.617423490971084_1796090438108",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796092238,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "epi_client_id",
+    "value": "1c3c2777-cf09-4f82-aaa1-d8575a3aa05d",
+    "domain": "www.ikea.com",
+    "path": "/",
+    "expires": 1827626438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "epi_tab_id",
+    "value": "3a9e0dc0-ca8a-41b4-9922-222cfc993426",
+    "domain": "www.ikea.com",
+    "path": "/",
+    "expires": 1796101238,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1796090438133.1472606147",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1798682438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "episod_session_cookie",
+    "value": "75dfbcaf5a05332a7738c5d1bac0459828bd92e296847dc843659a7090fbfacc",
+    "domain": "www.ikea.com",
+    "path": "/",
+    "expires": 1796092238.156129,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "episod_session_start",
+    "value": "1796090438137",
+    "domain": "www.ikea.com",
+    "path": "/",
+    "expires": 1796092238.156179,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_ttp",
+    "value": "3MquV1ONzHXU74btMdfUtjdmJkY.1796090438228",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1829786438.343281,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "C",
+    "value": "1",
+    "domain": ".adform.net",
+    "path": "/",
+    "expires": 1798768838.349691,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_tq_id.TV-5418727281-1.9eec",
+    "value": "00a9b10dad15801e.1796090438.0.1796090438..",
+    "domain": "www.ikea.com",
+    "path": "/",
+    "expires": 1830650438.414594,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uid",
+    "value": "8235935582517145151",
+    "domain": ".adform.net",
+    "path": "/",
+    "expires": 1801274448.153035,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_uetsid",
+    "value": "012d91f0ed2b11f19231ab2a8a44aa13",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796176849.006162,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetvid",
+    "value": "012d93e0ed2b11f18dd763fa152fd54d",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786448.966743,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796695238.515127,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "barometric[cuid]",
+    "value": "cuid_6b0e2a46-523d-4d71-b73a-4ac2f87644b5",
+    "domain": ".trkn.us",
+    "path": "/",
+    "expires": 1827626438.548974,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "flashtalkingad1",
+    "value": "\"GUID=69098EB7C72B89\"",
+    "domain": ".flashtalking.com",
+    "path": "/",
+    "expires": 1830254438.50466,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "30BAC156B74666243476D974B68D677B",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829786438.515061,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.1240611076.1796090439",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786438,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "episod_id",
+    "value": "1796090438578.f70cad29",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786438,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01M8QNA8ZAN4DP20APNCEKM834_.tt.1.1796090438634",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786438,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_rdt_uuid",
+    "value": "1796090438653.e5bf4e95-853d-414b-ab39-470e9cc8a8e6",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1803866438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "tfpsi",
+    "value": "2fb5e6a5-a025-4238-9672-54710d24af21",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796092238.970417,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "A3",
+    "value": "d=AQABBEYqDmsCEP7S00P6LZ-DYOrevFA-rN8FEgEBAQF7D2sYa9wn0iMA_eMDAA&S=AQAAArK1NHHBtq9FTA9VB6BVic4",
+    "domain": ".yahoo.com",
+    "path": "/",
+    "expires": 1827648038.69252,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sc_at",
+    "value": "v2|H4sIAAAAAAAA/wXBgQ0AMAQEwIkklOobpyqmMHzvXMoYq+j2K7LOTSlw2icBXEldmJETzsGmGP7OQvR4MgAAAA==",
+    "domain": ".snapchat.com",
+    "path": "/",
+    "expires": 1829786438.862,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "0PFj63PGH6r1OTJQG..BrDipG...1.0.BrDipG.AWfPxFbEA06HmtKZvQ9P-UU8Irs",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1803866438.91227,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rbu",
+    "value": "01a22f55-2524-7281-80b6-10f1308669e4",
+    "domain": ".reddit.com",
+    "path": "/",
+    "expires": 1829786438.975946,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDID",
+    "value": "eeed4130-fa63-4ea2-816b-ed10d4658bf7",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626439.545786,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "FPGSID",
+    "value": "1.1796090438.1796090438.G-S4EX53B760.6AJLXwHo5X58XFD8Yo7dDA",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796092239.130482,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_cs_c",
+    "value": "1",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1830254439,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_id",
+    "value": "b586e05e-4502-a2d2-f84b-de02e4124039.1796090439.1.1796090439.1796090439.1566490483.1830254439148.1.x",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1830254439,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_s",
+    "value": "1.0.U.9.1796092239168",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796092239,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_s_ctx",
+    "value": "1tmx41vgfg~uwww.ikea.com%2Fus%2Fen%2F~R",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1796092239,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUlAi0GZhAjdCK0nBSPkFlTsg7l31UR5XhlBBZ44W7KUz0mqSri-9lEYvA4Q0Y0",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830650439.243276,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "audit_p",
+    "value": "1|4ugNCOgAv/btMro/msFaA6XZVV0YR+I6Fa3DDrZkS0Uh0O4EZoEH2npryrWaEQJa0Ep9n6hS172M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLsO+0QIcFnjzMWZxK3tYTvNgAD2e0h3hpbCM09sEv9B2xXFAP5PbuXTJ2BxkTD4SS1bOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626439.255717,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "khaos",
+    "value": "MX41VGHR-I-D5RW",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626439.255762,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "khaos_p",
+    "value": "MX41VGHR-I-D5RW",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626439.255777,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "audit",
+    "value": "1|4ugNCOgAv/btMro/msFaA6XZVV0YR+I6Fa3DDrZkS0Uh0O4EZoEH2npryrWaEQJa0Ep9n6hS172M1KxoLazIt9i2Wk5FrGos0XY24Ec+XLsO+0QIcFnjzMWZxK3tYTvNgAD2e0h3hpbCM09sEv9B2xXFAP5PbuXTJ2BxkTD4SS1bOz6AjJtUa8ZnH3r7x5VAdeodiyl5GGjkt77VmXBK7kiCfUmSYXqD+ohH/uuQN8oOr/S07bYDcYQkZmofZQkSVSwKu1RXSJT0/fhu8/pkBO4VeIulq+4M1TRwmTZWV3Xc6UO785F0Pw==",
+    "domain": ".rubiconproject.com",
+    "path": "/",
+    "expires": 1827626439.255787,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "rwoznrSBBeIsuragfaLh8m3UH9A8MsKQtFja4GIdhhcjow5ug2RN9Up-Xwn7VvJ06Z6l7Ns7zFpN2PlbQ9jIL9eIjylLSc7-QdrcjdWG2T8.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866439.500774,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "310182911763618587",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1803866439.50085,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDCPM",
+    "value": "CAESFgoHcnViaWNvbhILCOy-yeCd1uc_EAUSFQoGZ29vZ2xlEgsIjvbJ4J3W5z8QBRIXCghhcHBuZXh1cxILCJa8muWd1uc_EAUYBSACKAYyCwjsksyNtNbnPxAFWgc5cGlkeHkxYAF6CQoFdGllcjEQAQ..",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626439.54583,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1115633075.1796090438.-.-.1796090448.158888920.1796090448.1796090448",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1803866438,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_S4EX53B760",
+    "value": "GS2.1.s1796090438$o1$g1$t1796090448$j50$l0$h1996324815",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786448,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "episod_session_id",
+    "value": "1796090438578.fd1c925c.1.1796090448597",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786438,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1796090438636::aW5UJTgBw_D1S8mGhXo7.1.1796090448643.0::1.-14841.0::0.0.0.0::0.0.0",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786448,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid_CR6808BC77UBVEOEFGAG",
+    "value": "1796090438636::5KjePIA5LitlasMmtvMQ.1.1796090448644.1",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1829786448,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

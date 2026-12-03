@@ -1,0 +1,662 @@
+[
+  {
+    "name": "X-AB",
+    "value": "69c2b286da6a4976878c344c983027e3",
+    "domain": "sc-static.net",
+    "path": "/scevent.min.js",
+    "expires": 1796177153.530966,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TVT",
+    "value": "Tue+Dec+01+02%3A05%3A54+2026~423b710a-57e7-41fd-949f-056b8709ac2f~~~~~~~~~|",
+    "domain": ".tealiumiq.com",
+    "path": "/tealium_ttd",
+    "expires": 1830650758.373556,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "WC_PERSISTENT",
+    "value": "JfVb3lggla7JcE2N1o6D3F%2FYFCKe%2FhAL3eznG0x9Aic%3D%3B2026-11-30+21%3A05%3A50.389_1796090750389-443910_0",
+    "domain": "www.hollisterco.com",
+    "path": "/",
+    "expires": 1801274750.493881,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "geoLocation",
+    "value": "US:AL:36849",
+    "domain": "www.hollisterco.com",
+    "path": "/",
+    "expires": 1798682750.49397,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ANF_TARGET",
+    "value": "ecf511ee-fc6b-4ad5-ae4d-211ae8783ce2.34_0_0.66",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626750.49405,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "xSeg",
+    "value": "p2=FS&c=FY&sq=a-1",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796177150.494084,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "demdex",
+    "value": "68104048113715646230000636284144414995",
+    "domain": ".demdex.net",
+    "path": "/",
+    "expires": 1811642751.553008,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "uPref",
+    "value": "{%22cur%22:%22USD%22%2C%22sf%22:%22US%22%2C%22shipTo%22:%22US%22%2C%22brnd%22:%22hol%22}",
+    "domain": "www.hollisterco.com",
+    "path": "/",
+    "expires": 1827626751,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "everest_g_v2",
+    "value": "g_surferid~aw4rfwAAADjZZw2t",
+    "domain": ".everesttech.net",
+    "path": "/",
+    "expires": 1827626751.49834,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "s_ecid",
+    "value": "MCMID%7C60091272702559323281001378907543899380",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830650751.512605,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dpm",
+    "value": "68104048113715646230000636284144414995",
+    "domain": ".dpm.demdex.net",
+    "path": "/",
+    "expires": 1811642751.553047,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AMCV_92D21C8B532954A90A490D4D%40AdobeOrg",
+    "value": "179643557%7CMCIDTS%7C20789%7CMCMID%7C60091272702559323281001378907543899380%7CMCAAMLH-1796695551%7C7%7CMCAAMB-1796695551%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1796097951s%7CNONE%7CMCAID%7CNONE%7CMCSYNCSOP%7C411-20796%7CvVersion%7C5.5.0",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830650752.035252,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mboxEdgeCluster",
+    "value": "34",
+    "domain": ".www.hollisterco.com",
+    "path": "/",
+    "expires": 1796092612,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mbox",
+    "value": "session#b37b8d24f8b743d68a0e1b7aa5876ad5#1796092613|PC#b37b8d24f8b743d68a0e1b7aa5876ad5.34_0#1859335553",
+    "domain": ".www.hollisterco.com",
+    "path": "/",
+    "expires": 1830650752.037269,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_fs_cd_cp_pRdRgnTnF68pCV2F",
+    "value": "AeD03QaYvhQetwyCQZuQUUUK3zqSGrelTrONnKUvQBDasb7K66RBO04Xv-Do0qZHRrbpYtvybPH4wnDXO0W6uTzf6zidEoSCcmH2SibggkF4Y1OxdnprwSnr9EmD1puF5tohytI9kvPn_QIoX6fh1wt5ERmWQl9TBOa2r6NaB3fYJZ9FyhEzrm24ges1w3CscweXXFIreZPywAUsmU4yi9ajEl7agAQu73yR6dC7LtKm99k=",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796094352.197351,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__sn",
+    "value": "1",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626758,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__se",
+    "value": "1%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__ss",
+    "value": "1%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__st",
+    "value": "1796092552297%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_ses_id",
+    "value": "1796090752297%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__pn",
+    "value": "1%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_v_mcid",
+    "value": "60091272702559323281001378907543899380",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626758,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_s",
+    "value": "KY1FixkN0HwfoWjfpbBdY7Ir8EfXg%2Bhf8XLbhWO5eBtzRdYixGWo2e5lBWNoOQ2y",
+    "domain": ".app.link",
+    "path": "/",
+    "expires": 1827626752.508529,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "thx_guid",
+    "value": "20a64b45c71b43de22f69d619ce99ef9",
+    "domain": "imgs.signifyd.com",
+    "path": "/",
+    "expires": 1829786752.655221,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tmx_guid",
+    "value": "AAyEMU7iOPciobrz-GHxWIj5S219xNI1oBtiq0AIRlUrcPTT4ltsBde6sebhrAH5SAeLQffeo2WcLrttmvfVLnfNRAVBLg",
+    "domain": "imgs.signifyd.com",
+    "path": "/",
+    "expires": 1829786752.655267,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rcs",
+    "value": "eF4NxLsVglAQBNCEiF7mHGZ5s58OLMAGcJ8BARlav97gLsunH2x2Nx1jn8TIFubbDujwzNd0M431-t7nfLIiwSjfaguZlAgBRJCq_7U7wmX2Aw4iFY0",
+    "domain": "www.hollisterco.com",
+    "path": "/",
+    "expires": 1830650752.755467,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "eventdb_testgroup",
+    "value": "a",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830650753.318512,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_vapi_domain",
+    "value": "hollisterco.com",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626758,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main__prevpage",
+    "value": "hol:hol:homepage::::::%3Bexp-1796094353323",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796094353,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_v_id",
+    "value": "01a22f59f13600207461a662bf5e05075002306d007ee",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626758,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_dc_visit",
+    "value": "1",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626758,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_dc_event",
+    "value": "1%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_scid",
+    "value": "PB-HwLuDMe-Ukd51fnZtB1AkQ1rnGnZc",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830218753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_scid_r",
+    "value": "PB-HwLuDMe-Ukd51fnZtB1AkQ1rnGnZc",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830218753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TAPID",
+    "value": "abercrombie-hco/main>01a22f59f13600207461a662bf5e05075002306d007ee|",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626753.542755,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ttp",
+    "value": "3Mqv8eUt0yRLofHVIAq3V9Pt6Am.1796090753525",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1829786753.546949,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1949837531.1796090754",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1803866753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TDID",
+    "value": "423b710a-57e7-41fd-949f-056b8709ac2f",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626754.00626,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1796090753761.515722349100715713",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1803866768,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_pin_unauth",
+    "value": "dWlkPVl6bG1PVEU0WXpBdE1tUXlOQzAwT1dOakxXRmpaVFV0T1RRNE9XTXpOemxrTWpRMA",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1829786753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01M8QNKWSK0SME99ZEDTRB7SH6_.tt.1.1796090753843",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1829786753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tfpsi",
+    "value": "642176b2-fe6d-43bd-b37f-4c9cf279aed3",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092554.167759,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__spdt",
+    "value": "99e63584dea74a56b997147891f54325",
+    "domain": "www.hollisterco.com",
+    "path": "/",
+    "expires": 1827626753,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUkA3HsaPZKIxg97Ed5qMm2BJz97k2ujClW1AZtl7Mftm3qgPZqQ5nsaPTc3sNI",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830650753.96313,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "0lVY7vOk7rCVnc16S..BrDiuB...1.0.BrDiuB.AWefStv9KhFw3UnaGwVzlU-ARg0",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1803866753.980815,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_pinterest_ct_ua",
+    "value": "TWc9PSY3SnM4bzVYVGRMRmd3NVJvekxKNXBpZjUyNzhmbU44VGdyendnNHJiSENqWit3S3FJbDdxMVh0SkcrWVI1R3AvVk9Gd05ZbVVmRHFITHhYUVdqR0lCdzBiK2FPdVJ4dnBZazNTU1BTRHh4OD0mZEw1T3Vwb1drOEVXUWtZcXNNZDRzaDFmVmpFPQ==",
+    "domain": ".ct.pinterest.com",
+    "path": "/",
+    "expires": 1827626753.990998,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TDCPM",
+    "value": "CAESFQoGZ29vZ2xlEgsIwNuQnLXW5z8QBRgFIAIoAjILCP7ywcbL1uc_EAU4AQ..",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1827626754.006322,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fs_lua",
+    "value": "1.1796090753792",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092554,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "fs_uid",
+    "value": "#o-234GET-na1#4e3b9358-8b94-4c72-bb95-fc226dec7d9f:ffa06913-a8a5-4837-a8e2-f9870f72ab11:1796090753792::1####/1827626755",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1827626755,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "sc_at",
+    "value": "v2|H4sIAAAAAAAA/03GyQ0AIAgEwIpIFlxE7MZ4VGHxfp3XqPn2Fi7NmMIBk5wIscJZwbF4zlWia2RFIpz3Kx5uLpQrQAAAAA==",
+    "domain": ".snapchat.com",
+    "path": "/",
+    "expires": 1829786754.280662,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "A3",
+    "value": "d=AQABBIIrDmsCEKMPy-asS-P11HIhVh6WFJIFEgEBAQF9D2sYa9wn0iMA_eMDAA&S=AQAAAgNp8s5lWbhmzuUGyyfFWs0",
+    "domain": ".yahoo.com",
+    "path": "/",
+    "expires": 1827648354.167094,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_TS",
+    "value": "1796090754161",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274754.212463,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_DID",
+    "value": "a85dfdad-bc83-471d-80a5-f9359f3736c6",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274754.212597,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_3WAY_SYNCS",
+    "value": "",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1801274754.212712,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sctr",
+    "value": "1%7C1796018400000",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1830218754,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_ttd_uuid",
+    "value": "423b710a-57e7-41fd-949f-056b8709ac2f%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utag_main_cms_874",
+    "value": "1%3Bexp-session",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1796092558,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tcs.domain",
+    "value": "eyJhYmVyY3JvbWJpZS1oY28vbWFpbiI6Ind3dy5ob2xsaXN0ZXJjby5jb218MTc5NjA5MDc1ODQwMiJ9",
+    "domain": ".tealiumiq.com",
+    "path": "/",
+    "expires": 1811815558.418994,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tcs.gdpr",
+    "value": "eyJhYmVyY3JvbWJpZS1oY28vbWFpbiI6IjB8MTc5NjA5MDc1ODQwMiJ9",
+    "domain": ".tealiumiq.com",
+    "path": "/",
+    "expires": 1811815558.419071,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tcs.ttd_uuid",
+    "value": "eyJhYmVyY3JvbWJpZS1oY28vbWFpbiI6IjQyM2I3MTBhLTU3ZTctNDFmZC05NDlmLTA1NmI4NzA5YWMyZnwxNzk2MDkwNzU4NDAyIn0=",
+    "domain": ".tealiumiq.com",
+    "path": "/",
+    "expires": 1811815558.419093,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TAPID",
+    "value": "abercrombie-hco/main>undefined|tealium_ttd/main>01a22f59f4097d60b14c5c40e22a4835|",
+    "domain": ".tealiumiq.com",
+    "path": "/",
+    "expires": 1827626758.419109,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1796090753849::_yfqTDRWCaf67_D3LfCg.1.1796090768015.0::1.-3854.0::14157.2.180.671::0.0.0",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1829786768,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid_C0V7TT95A0R73RNS6V40",
+    "value": "1796090753848::bqodK1xIDmj0Dy-uu3Oa.1.1796090768015.1",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1829786768,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-12-01T02:06:08.054Z",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1811642768,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Mon+Nov+30+2026+20%3A06%3A08+GMT-0600+(Central+Standard+Time)&version=202511.1.0&browserGpcFlag=0&isIABGlobal=false&identifierType=Cookie+Unique+Id&hosts=&consentId=74b133e5-a00d-49c2-ad52-b66970f8d153&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&iType=6&intType=6",
+    "domain": ".hollisterco.com",
+    "path": "/",
+    "expires": 1811642768,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

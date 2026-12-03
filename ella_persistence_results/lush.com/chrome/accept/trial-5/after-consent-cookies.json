@@ -1,0 +1,330 @@
+[
+  {
+    "name": "preferred-market",
+    "value": "us",
+    "domain": "www.lush.com",
+    "path": "/",
+    "expires": 1827626583.584868,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "preferred-language",
+    "value": "en_us",
+    "domain": "www.lush.com",
+    "path": "/",
+    "expires": 1827626583.584899,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cf_clearance",
+    "value": "CmlEnLOOV-NraP-DLoacizHUCisqujFsobsWskJ0S1tRtpRpWc3GZzYulKO8DF4FhGI6lnoOrrLzC73PA2i_pxwcIgyyWCInqcYTbYNllvxA0yFFXuUPmqIuMGhv5LyHjP3BQJU_tKz6Y-u06cD3cRTXT_pTeJp_v2o5hNpjXGOtplKV40nH35RGtTkGc9L2hUZ86fHBAyTLgH-6lyltlJ8Wy1SwW420zFHrfPRRmkLqRSOTKwC63SGWX7dSV1yWovxZOPxyGjMLUk4qJ8QJWS4j1oOXG7xr30c63EG0rKCXPQluDGm9CaBx3YC5Mk5YV5MZZdIZPRuVG5GBuWCAWW_3clRu5axCGCQ4UP1eTlo",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626583.467358,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "BVBRANDID",
+    "value": "82c57bc0-40aa-4ddb-a24f-97273eb97a8b",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626583,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "BVBRANDSID",
+    "value": "1a39d4f2-d6b1-41e7-ad96-100ba1c8c621",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796092383,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cfwaitingroom",
+    "value": "ChhWUXcyUlVsRFY2VUJYbXlwMnRTOWJnPT0SgAJtOXdoT0toWE1QYXpLeWJyQ0xOWWVZRFNubEFvcmVma0FxWWNiY0l4M0JUaU5STmFLNUI3cHZBcWdWbE9ZQjdRUmQrdDFSVnpSVFY0OW9KY2E3d0FLY0JaZlBXT0R6YVpHd2ljclBHSTArN0pxbVNTSm9tZVZnQTZ5aVNnZGJ3WnhDU21YN2tDSTN0NVZYeXRQUityMkVvNEJpbkhYcitLYTVjRGp6RCtJOXJoKzFBQllDVHd5WjIwcEhTVHlqYjl6TlQydHF5YTlpanIxUmxRclVWZ3JxeWtzNTJwV3JhdmREZWMyeEM4WTBMZm1xeVhmcGpnTFVlUjFTZWtCb0lw",
+    "domain": ".www.lush.com",
+    "path": "/",
+    "expires": 1796091183.77857,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "__cf_bm",
+    "value": "WUKVv6gB6BbcOF1n5wyPrC7SS_.XBT2WZ4Cavs7HMo0-1796090587.9904435-1.0.1.1-kH5xpiRz9D40EPpyNkMyjzPQFQYQlkzHVVdW.Is8y9wTCln3Ce4ZYHlySS3CbSzGg3F933Av_YE3wuboLhgE0R82NnuJw9uuY7ya2jBKi7RdBQM6oBi_T3vi1ruz5NWK",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796092388.010959,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "lush-commerce-cookies",
+    "value": "%7B%22necessary%22%3Atrue%2C%22statistical%22%3Atrue%2C%22chat%22%3Atrue%7D",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626596.947338,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.347045153.1796090597",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1803866597,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_G7G8V3E5ZS",
+    "value": "GS2.1.s1796090597$o1$g0$t1796090597$j60$l0$h0",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650597.389628,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.96419162.1796090597",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650597.47939,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_N5RVGVF1W0",
+    "value": "GS2.1.s1796090597$o1$g0$t1796090597$j60$l0$h63035214",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650597.434143,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_L8TMXCLQMX",
+    "value": "GS2.1.s1796090597$o1$g0$t1796090597$j60$l0$h0",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650597.479143,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ab.storage.deviceId.dd8f95a8-8d08-4e8f-bf05-c692bf2901dc",
+    "value": "g%3A75661928-704a-73c2-6eec-b18a1b1e79b0%7Ce%3Aundefined%7Cc%3A1796090597504%7Cl%3A1796090597504",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650597,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetsid",
+    "value": "6002b8a0ed2b11f184905f0e7a963378",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796176997,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetvid",
+    "value": "6002aaf0ed2b11f1a293db8e769dbda1",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1829786597,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".bat.bing.com",
+    "path": "/",
+    "expires": 1796695397.594504,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "2C870479E84B6C92000F1C5BE9A76DAF",
+    "domain": ".bing.com",
+    "path": "/",
+    "expires": 1829786598.005571,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_pin_unauth",
+    "value": "dWlkPU1XWTJOekZsTURrdE5HRTBaaTAwT1RrMkxUaGhabVl0WVROa1lXUTNPRGMxTlRVMg",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626597,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_pinterest_ct_ua",
+    "value": "TWc9PSZJcThjUTR3Sm9oQUtxTTlrQ1BDV1QwN0JOeEN6RWppMGhzRVZ6L1hQM1BTRWNnSW8vSnYrUmEzenpmNnhMa1B3VzR1M0FjVjdtOTE1b2x2NzBPWE1lQzErdGZFb2tTQWd0T1lxVk9XazlaTT0mc0RzK2xmbUZLM1VVbk5yVzBIelR0MUIvWEY4PQ==",
+    "domain": ".ct.pinterest.com",
+    "path": "/",
+    "expires": 1827626597.759515,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "CLID",
+    "value": "094c433ff6374129a2a554d340e25798.20261201.20271201",
+    "domain": "www.clarity.ms",
+    "path": "/",
+    "expires": 1827626597.765404,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUlP19ATws6AqxOaE5k0pAo3vjuZxQoA5kjBIEKn5bRu5zF7mv0cUcuRnRhnugM",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1830650597.87807,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_clck",
+    "value": "12cyi59%5E2%5Egbm%5E0%5E2526",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626597,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1796695398.005632,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SRM_B",
+    "value": "2C870479E84B6C92000F1C5BE9A76DAF",
+    "domain": ".c.bing.com",
+    "path": "/",
+    "expires": 1829786598.005649,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "SM",
+    "value": "C",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MUID",
+    "value": "2C870479E84B6C92000F1C5BE9A76DAF",
+    "domain": ".clarity.ms",
+    "path": "/",
+    "expires": 1829786598.078998,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "MR",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1796695398.079029,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ANONCHK",
+    "value": "0",
+    "domain": ".c.clarity.ms",
+    "path": "/",
+    "expires": 1796091198.079043,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_clsk",
+    "value": "8fg2x8%5E1796090598337%5E1%5E0%5Ee.clarity.ms%2Fcollect",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796176998,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "SYCYEE5jU9tqu77o7OcfYTRhiSF_tgBn.9D1oEi95Qs-1796090603.647937-1.0.1.1-pBdOqCJuaz3U1WVAEhp4sexvlGNVy_WbZm4mZcTA3.DpTy3KLvUjeSzGOOo8FvQnUHKBJjBFN70Xdup3I1Iqq35l2KKtFpuFttj_pzxqNRr3X62hFRmsDUllGY5lAIGe",
+    "domain": ".braze.eu",
+    "path": "/",
+    "expires": 1796092403.670728,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "ab.storage.sessionId.dd8f95a8-8d08-4e8f-bf05-c692bf2901dc",
+    "value": "g%3A258c8b46-ef04-f64a-ec5a-a37fa26d56bb%7Ce%3A1796092403733%7Cc%3A1796090597501%7Cl%3A1796090603733",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1830650603,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

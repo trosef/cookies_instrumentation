@@ -1,0 +1,62 @@
+{
+  "website": "https://www.hollisterco.com",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "5",
+  "startTime": "2026-12-01T02:06:55.051Z",
+  "endTime": "2026-12-01T02:08:03.445Z",
+  "requestCount": 483,
+  "cookieCount": 73,
+  "beforeConsent": 84,
+  "afterConsent": 86,
+  "returningVisit": 73,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 13,
+    "retained": 73,
+    "addedCookies": [],
+    "removedCookies": [
+      "dtCookie",
+      "ANF_AUTHENTICATION",
+      "ANFSession",
+      "rxVisitor",
+      "at_check",
+      "AMCVS_92D21C8B532954A90A490D4D%40AdobeOrg",
+      "s_cc",
+      "adobe_page_type",
+      "adobe_page_name_persist",
+      "rxvt",
+      "s_sq",
+      "dtPC",
+      "dtCookie"
+    ]
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T02:07:06.675Z",
+      "cookieCount": 84,
+      "requestCountSoFar": 410
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T02:07:48.453Z",
+      "cookieCount": 86,
+      "requestCountSoFar": 472
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:07:59.671Z",
+      "cookieCount": 73,
+      "requestCountSoFar": 483
+    }
+  ],
+  "errors": []
+}

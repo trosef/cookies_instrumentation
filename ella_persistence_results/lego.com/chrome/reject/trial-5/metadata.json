@@ -1,0 +1,48 @@
+{
+  "website": "https://www.lego.com/en-us",
+  "browser": "Chrome",
+  "condition": "reject",
+  "trial": "5",
+  "startTime": "2026-12-01T01:59:11.943Z",
+  "endTime": "2026-12-01T02:00:04.315Z",
+  "requestCount": 295,
+  "cookieCount": 17,
+  "beforeConsent": 15,
+  "afterConsent": 17,
+  "returningVisit": 17,
+  "cookieBannerReappeared": false,
+  "cookieComparison": {
+    "added": 0,
+    "removed": 0,
+    "retained": 17,
+    "addedCookies": [],
+    "removedCookies": []
+  },
+  "waitTimesMs": {
+    "initial": 10000,
+    "afterConsent": 10000,
+    "afterBrowsing": 10000,
+    "returningVisit": 10000
+  },
+  "checkpoints": [
+    {
+      "label": "before-consent",
+      "timestamp": "2026-12-01T01:59:23.173Z",
+      "cookieCount": 15,
+      "requestCountSoFar": 142
+    },
+    {
+      "label": "after-consent",
+      "timestamp": "2026-12-01T01:59:49.840Z",
+      "cookieCount": 17,
+      "requestCountSoFar": 162
+    },
+    {
+      "label": "returning-visit",
+      "timestamp": "2026-12-01T02:00:01.322Z",
+      "cookieCount": 17,
+      "requestCountSoFar": 295
+    }
+  ],
+  "errors": []
+}

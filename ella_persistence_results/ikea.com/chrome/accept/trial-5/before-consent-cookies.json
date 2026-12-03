@@ -1,0 +1,86 @@
+[
+  {
+    "name": "guest",
+    "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImVxSFFLR3duR3hfV3dJZkx0RGpaeDA5MTUzS2xSam5fVE1nVUlMYlJ5RncifQ.eyJpc3MiOiJodHRwczovL2FwaS5pbmdrYS5pa2VhLmNvbS9ndWVzdCIsInN1YiI6ImI2N2NhYWQ4LTFhMDgtNDZjMS04ZDZkLWM3NzNhZDRlOWY4MyIsInJldGFpbFVuaXQiOiJ1cyIsImlhdCI6MTc5NjA5MDQyNSwiZXhwIjoxNzk4NjgyNDI1fQ.OKWJ3rQG3_rqZDW5deD3WG_YPgNku5ZUi6D5ywpcq9Ib7ZnRKVvwp1ec4_biENmCD1Qfwnbb6uxC0JNwo-vJVVK_2-LSYlYEPrJLAVrMdAYkvso1wVa48YSkARCvm4HgeN_iAsfVaZ8P-6GwwTZNt3aNQx1Vfm47bQ5Z5fEQqSY",
+    "domain": ".ikea.com",
+    "path": "/us/",
+    "expires": 1798680625,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Mon+Nov+30+2026+20%3A00%3A25+GMT-0600+(Central+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=1aaabfa4-68b6-4f9c-9bc7-44e8d9c69fe5&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=https%3A%2F%2Fwww.ikea.com%2Fus%2Fen%2F&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0",
+    "domain": ".ikea.com",
+    "path": "/us",
+    "expires": 1827626425,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ikexp_id",
+    "value": "7d080338-a1ae-4334-8c86-68daed02c5e8",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1827626423.98368,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ikea_geo",
+    "value": "US",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "9beMortDgt_DK2_HEUmwjF8RPLhWCDgRiY080vEO10o-1796090423.9013653-1.0.1.1-aZn506xfv8mJT1jvpvxrhiGBiSM9Lj519E1Gz_kLlVzMqRQ70fIxefiQ5XM1oqBzMlF4ZYnKn.ZpzlsoD8X6xUwfXjBwy9hks3xI_ormFHLxmekhojc0CZBVVb8K17p6",
+    "domain": ".www.ikea.com",
+    "path": "/",
+    "expires": 1796092223.984185,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "ikea_cookieconsent_us",
+    "value": "%7B%221%22%3Atrue%2C%22showBanner%22%3Atrue%7D",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1827626424,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "1jWHj5k.vsbRSDZkwzpsmdiXl2jQVV8g.HsluWqIuog-1796090424.8842306-1.0.1.1-2bZdmA1ROkEEUk3jpcMVX9rdOrXa7tV5IjK4yvRNJnGkwJsk3bj0lwBLpeYHISuun.b_IFuIFYN_j3jMNlHIPnrDqVGxjjD0NkBvde_IgEo8dynitLqBmFd0fxNp2K1c",
+    "domain": ".accounts.ikea.com",
+    "path": "/",
+    "expires": 1796092224.944007,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://ikea.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "IRMW_CART_COUNT_US",
+    "value": "0",
+    "domain": ".ikea.com",
+    "path": "/",
+    "expires": 1798682426,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

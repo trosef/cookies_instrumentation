@@ -1,0 +1,112 @@
+[
+  {
+    "name": "preferred-market",
+    "value": "us",
+    "domain": "www.lush.com",
+    "path": "/",
+    "expires": 1827626662.514935,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "preferred-language",
+    "value": "en_us",
+    "domain": "www.lush.com",
+    "path": "/",
+    "expires": 1827626662.514987,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "BVBRANDID",
+    "value": "2648e0c9-8a3a-4aad-9be6-19aab3909e77",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626662,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "BVBRANDSID",
+    "value": "bac1b381-eadc-4bea-87f4-6006edadc32d",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796092462,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cfwaitingroom",
+    "value": "ChhnSldLWEt1VWNhRDdFTWNjekoxS0ZRPT0SgAJ1N1hqQ25ZdlpPRWVpYkVObUV6L3hQMHVraEFYaU1neUx2QzlDOHlTUC9JYU5Kejc0ZW41UUgrODdrT2owaU1oRkUwaVNtc0NMQWtSY3k3Zk5ocTVjdEJpSWp3VFhoanBGUnNQa2JVSzBVbWlDa2tPMVhZQXBMWGk2YTJzbDNIMVZSS2QvSUZHT0FSeVBSZU5NaG1zaVhnUVhrbCtyZVo2SWV1RTdKWlJaWmpPUjJ3dUJWR1lLYjdFU0FpVEpadjJjQ1BTY250OHZBNDdlc0Jqd2l6bTJId1ZadVVzVXhrYzNpUENpdUcxVEtmMW1zb0xkNVU4NThmYktFbWhlU2lJ",
+    "domain": ".www.lush.com",
+    "path": "/",
+    "expires": 1796091262.764381,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "lush-commerce-cookies",
+    "value": "%7B%22necessary%22%3Atrue%2C%22statistical%22%3Afalse%2C%22chat%22%3Afalse%7D",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626676.414284,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cf_clearance",
+    "value": "Cq7bcX96_kjjpuxfs23l_yonm5kbPnELbSp-lgvSvtOVKWUzw8adpa6sn2_JsiNiT-L14CslWySAgfQClLGevjU9y0IIIRT4XfI1iv5n3rQYeRSF4m5yXXVKMZybqhSj3V1jssvn019hlIr83B7La_bOGWNvKkaXp8QnaZPPHrHySIoyK7xXLDEGLGnrswUsbw6Cl6KU30NrIWcTFMn3bKMIURdVWPmCFniD3odgek7sPFCXf2jSMObG938SAOSlxDPUQP1sEY6dB-P6aEjQcz2_bPuyvSjsisVHU6tCwTot7fgHIK9PIb-o0m7qZxupzLiSw4kJ3_wyh2wty3a49C3ZvEmWug0JfrC-cF5_NEumxzJR5lFZ6y-X1g3E4P97saBzl818CNMoJnkcmRnsT4xbDtH7cg8GIXb8Y7Y2yjGD11CoTFFeewVaCoZX0gGzUcT-ROUx94mZPC8M6G9xm4hSpHHQAmF4eiIsUT1zx9_YATed720KFOMs331zYEHmvJM1eMlIGxjvfJOib8-7VPY9Ybi8D-zoLklOaLlNaLDFrKDhuM-cHFXsDb_EVSWaZk-83PAQKfCzNQ-1UkwX5YkMqmQrbaQKadSBgBwtutJgwR61Txj9T0HXNwJyE90ZTPziuumgVHhR6WFQol0tPAbRyI7qU8ofHQa7c1UpyGhcasLiDDQdNO3Vz67q-sTgvKpOVn97-KCeceRVCE8dfyhgLVIXXcv3ng6kiZ8qlWr8Uq0RQzbYsWSSTd28vOoCiszHwaCRn-NCP4qleERCGSCy_MdDr-Mb8FIeXs7WvAkiB-RnT_Oe0y1l6apMJ5bj5L3lIrryd8tNo-cMthyI6B58bc_P5ALEKJqgTQBvvxC18BZSZSL34sFpFTpUTmBjAR6uoVzWva3ax_YS9j0biJdDSxnnGi8NAFtw5LYfCf2ergS4mKNesIvZcgBOnNMmnLLXSnfEnhCLuoVpnuU3ukJlGgsT0_Yrx_aAMmpdpiJPJV_gLVxcaVfZitmLW0fmHAoVDDiwE_juoHTKGN7WMuuOikh7yyqb6lVWFUN-tuzMIXa2xD71cIwug44xCtnvTiITX-fWjrZkgGJClyB0vt4BsP66BA_BBXzck0DBKQo_DRkUo9FNdfQzX-6Ig-xIao3zn8oB9RGKqyZg1aQNj8u3OpphjU9CNj-u9vCbpgur_GdShugPKNcTpUGX5mf5uIHesaPEnSDzUXq9fe_EURxUCKRtsrh82m7h4kz64PyPWOc_ar5q4LGJUs9EoY0zVNUZ1cC_KRy5HDpakxKjModP5fD4r7xIWWOSIMr91O4zrf5FpYkgIVteA4uwzMid4Gu4ftOFoEmoHnQD-S_4UkMpNp4HLI8MSSQhIJlXg-czxn0lSFCUqYswC12fMmUCmGZtIaXQyGRtnOQJDL371pGATQZy0unnJUfe_YBah9ARFZbTXI9UHJdZvpsvHvcMFwr7f_R-i-EEp_jBJ37Kicc5WlC2UHPHJA6Yr6JuijeHikz09iyvjtW2Dg6pLEnw1jsxSW3BgpzU2jQB8_FnytEyYhHenJkSLi-MiVM7YOnKswEaFRXAquskna3I3D2db5sJE1fXk8zHa9s",
+    "domain": ".cloudflare.com",
+    "path": "/",
+    "expires": 1827626705.960453,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "cf_clearance",
+    "value": "CpdwGz7YHiZ1tohWISMOQrgJhkyUqfw0_OksfT18dH_Fi2lRY-oGN18yRA3w11NqmTrEHgQ3oeGhirQqi55vD3JX_GIW1a9YqaRWHV5eeqNEQxgAzWNM0OSmjDnATaIpG2nBwAsym_XHtrWgQzO2nru53VFgKJGPSgXXNpj09-lXCpXGolnKJUoCmXWhH8ckcxADl-VyZKse1oCnVeFnMsdd_8gp36Bwh4N0a_BVDyZbLLAP9hYwul4fNLO-Idw3iBlPSNuRuCDDmcFJSibhQtA5Rfs0O6xa44-JsH2wqJ_8P6ogo9KVwRMOSdkfs5co0xbrXB_bCczNl7VNnZqw-C1OH2rFc_wlm7NYfFCG_HihoQjIVK7QED8rDzYOWw6N3j_U5YSqrp0LQrWJs3-HhIzOAYuNCB7RWDD56iRq36WCBL9q5AllYgbHYAM5UjMNKMk67w",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1827626706.023981,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "cf_chl_rc_ni",
+    "value": "1",
+    "domain": "www.lush.com",
+    "path": "/",
+    "expires": 1796094306,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  },
+  {
+    "name": "__cf_bm",
+    "value": "xTnTdocPmUcAF9.0MIQnldBomuonhvUQRlm4L9SFMXw-1796090708.3557782-1.0.1.1-39IHeXef6b1SY0leoJyzf9v_fERTqi36ZSzoceZ2jxYkmEdU9Ap6H_D3O_Ux5Ob3hn5CqxZmgY1UPfcT7Lm_4ltWPs5xY0RM6OWXDk0DdbG5.msvpcR7F_7tkRpNqJDq",
+    "domain": ".lush.com",
+    "path": "/",
+    "expires": 1796092508.410804,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://lush.com",
+    "_crHasCrossSiteAncestor": false
+  }
+]
